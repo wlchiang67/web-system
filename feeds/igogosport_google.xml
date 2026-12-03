@@ -7469,7 +7469,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/652cdae6ac7396000eabc12f/original.jpg?1697438437</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>2280 TWD</g:price>
           <g:sale_price>799 TWD</g:sale_price>
           <g:item_group_id>658c00c588697d001a5870cd</g:item_group_id>
@@ -8067,7 +8067,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/65c076568f84610011e25905/original.jpg?1707112022</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙喇叭</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>9980 TWD</g:price>
           <g:sale_price>4999 TWD</g:sale_price>
           <g:item_group_id>65f8f65636196c001196cc8a</g:item_group_id>
@@ -10721,7 +10721,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6319acc474441c0025212acf/original.jpg?1662627011</g:image_link>
           <g:product_type>省錢專區 &gt; 盒損品 &gt; 兒童專區</g:product_type>
           <g:condition>refurbished</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>2680 TWD</g:price>
           <g:sale_price>1599 TWD</g:sale_price>
           <g:item_group_id>66b2d354b31b99849d7f6ed4</g:item_group_id>
@@ -11739,7 +11739,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/65644ebf16a92c001a12bff2/original.jpg?1701072574</g:image_link>
           <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
           <g:condition>refurbished</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>3280 TWD</g:price>
           <g:sale_price>1399 TWD</g:sale_price>
           <g:item_group_id>66d9283e5b9666000d1be3bf</g:item_group_id>
@@ -14370,7 +14370,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/67234b6d30628e00103980af/original.jpg?1730366317</g:image_link>
           <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙喇叭</g:product_type>
           <g:condition>refurbished</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>2980 TWD</g:price>
           <g:sale_price>2159 TWD</g:sale_price>
           <g:item_group_id>673447efe8041e000fe40768</g:item_group_id>
@@ -15464,22 +15464,6 @@
           <g:age_group>adult</g:age_group>
           <g:gender>unisex</g:gender>
           <g:color>石墨黑</g:color>
-        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
-          <g:id>677f2c19162a84000e744faa</g:id>
-          <g:title>【盒損品】JLab Epic Sport ANC 3 運動降噪真無線藍牙耳機</g:title>
-          <g:description>Hi-Res認證高清音質，LDAC無損傳輸，完美音質，空間音訊，沉浸式體驗，動圈及動鐵雙單體提供完整豐富音頻，Hybrid 主動降噪，可客製調整降噪強度IP66 強效防塵防水最適合運動，符合人體工學，牢固舒適，點擊查看更多&gt;&gt;&gt;&gt;&gt;</g:description>
-          <g:link>https://store.igogosport.com/products/677f2c19162a84000e744faa</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/6722f61313e9601b26152991/original.jpg?1730344467</g:image_link>
-          <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
-          <g:condition>refurbished</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>4680 TWD</g:price>
-          <g:sale_price>2952 TWD</g:sale_price>
-          <g:item_group_id>677f2c19162a84000e744faa</g:item_group_id>
-          <g:identifier_exists>false</g:identifier_exists>
-          <g:brand>JLab</g:brand>
-          <g:age_group>adult</g:age_group>
-          <g:gender>unisex</g:gender>
         <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
           <g:id>677f479a1a2b4a000a4330a9:677f479afa15ae000b91393d</g:id>
           <g:title>【盒損品】Marshall Stanmore II Bluetooth 藍牙喇叭</g:title>
@@ -20250,7 +20234,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/65644ebf16a92c001a12bff2/original.jpg?1701072574</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>3280 TWD</g:price>
           <g:sale_price>1299 TWD</g:sale_price>
           <g:item_group_id>6846a5d23d6bfd7bb2f2125b</g:item_group_id>
@@ -22002,22 +21986,6 @@
           <g:gender>unisex</g:gender>
           <g:color>太空藍</g:color>
         <g:custom_label_0>kids_watch</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
-          <g:id>6889e30278275600102873ce</g:id>
-          <g:title>【福利品】JLab Epic Sport ANC 3 運動降噪真無線藍牙耳機</g:title>
-          <g:description>Hi-Res認證高清音質，LDAC無損傳輸，完美音質，空間音訊，沉浸式體驗，動圈及動鐵雙單體提供完整豐富音頻，Hybrid 主動降噪，可客製調整降噪強度IP66 強效防塵防水最適合運動，符合人體工學，牢固舒適，點擊查看更多&gt;&gt;&gt;&gt;&gt;</g:description>
-          <g:link>https://store.igogosport.com/products/6889e30278275600102873ce</g:link>
-          <g:image_link>https://img.shoplineapp.com/media/image_clips/6722f61313e9601b26152991/original.jpg?1730344467</g:image_link>
-          <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
-          <g:condition>used</g:condition>
-          <g:availability>in stock</g:availability>
-          <g:price>4680 TWD</g:price>
-          <g:sale_price>2624 TWD</g:sale_price>
-          <g:item_group_id>6889e30278275600102873ce</g:item_group_id>
-          <g:identifier_exists>false</g:identifier_exists>
-          <g:brand>JLab</g:brand>
-          <g:age_group>adult</g:age_group>
-          <g:gender>unisex</g:gender>
-        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
           <g:id>6889e375c6e32c0012d607c7</g:id>
           <g:title>【福利品】JLab JBuds OPEN SPORT  開放式運動藍牙耳機</g:title>
           <g:description>開放式設計不悶耳超舒適，可塑性耳掛依耳形調整極致舒適，14.2mm白金單體高品質音效，總播放時間可長達26小時，多點連線，任兩個設備間無縫自由切換，IP55防塵防水最適合通勤運動，AI降噪技術，全觸控式操作，點擊查看更多&gt;&gt;&gt;</g:description>
@@ -22811,7 +22779,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/68ac187503121600188ced89/original.png?1756108916=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
           <g:product_type>找商品 &gt; 藍牙喇叭 &gt; 攜帶式藍牙喇叭</g:product_type>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4980 TWD</g:sale_price>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
@@ -27120,7 +27088,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/68ac187503121600188ced89/original.png?1756108916=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
           <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙喇叭</g:product_type>
           <g:condition>refurbished</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4233 TWD</g:sale_price>
           <g:item_group_id>69ddc8a39653761f7ad76dfa</g:item_group_id>
@@ -28181,7 +28149,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6854d1577bee19001013f2d9/original.jpg?1750389079</g:image_link>
           <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
           <g:condition>refurbished</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>1580 TWD</g:price>
           <g:sale_price>899 TWD</g:sale_price>
           <g:item_group_id>6a0bbfd12d10ed20551af0b3</g:item_group_id>
@@ -28570,7 +28538,7 @@
           <g:product_type>找品牌 &gt; Cricut｜裁切機 &gt; Cricut｜裁切機/燙印機</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-01T04:01+0800</g:availability_date>
+          <g:availability_date>2027-01-02T04:02+0800</g:availability_date>
           <g:price>11280 TWD</g:price>
           <g:sale_price>9399 TWD</g:sale_price>
           <g:item_group_id>6a27e534adedab51afce9498</g:item_group_id>
@@ -28603,7 +28571,7 @@
           <g:product_type>找品牌 &gt; Cricut｜裁切機 &gt; Cricut｜裁切機/燙印機</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-01T04:01+0800</g:availability_date>
+          <g:availability_date>2027-01-02T04:02+0800</g:availability_date>
           <g:price>7980 TWD</g:price>
           <g:sale_price>7199 TWD</g:sale_price>
           <g:item_group_id>6a2a840ab3f7333708da9279</g:item_group_id>
@@ -30229,7 +30197,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6a583c33bf2a66000e1243b5/original.jpg?1784167475=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
           <g:product_type>找功能 / 按預算 &gt; 價格選選 &gt; $1000 ~ $1999</g:product_type>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>1980 TWD</g:price>
           <g:sale_price>699 TWD</g:sale_price>
           <g:item_group_id>6a583cf89e95a9b376689e45</g:item_group_id>
@@ -31521,7 +31489,7 @@
           <g:product_type>找品牌 &gt; Cricut｜裁切機 &gt; Cricut｜裁切機/燙印機</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-01T04:01+0800</g:availability_date>
+          <g:availability_date>2027-01-02T04:02+0800</g:availability_date>
           <g:price>14680 TWD</g:price>
           <g:sale_price>13399 TWD</g:sale_price>
           <g:item_group_id>6a857938c9f5410f9f1b9fe2</g:item_group_id>
@@ -33026,7 +32994,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6acc41866645af7fa0adcd1f/original.jpg?1791771013=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
           <g:product_type>找品牌 &gt; Cardo｜戶外/安全帽藍牙耳機 &gt; Cardo｜戶外運動藍牙耳機</g:product_type>
           <g:condition>new</g:condition>
-          <g:availability>out of stock</g:availability>
+          <g:availability>in stock</g:availability>
           <g:price>10800 TWD</g:price>
           <g:sale_price>9680 TWD</g:sale_price>
           <g:item_group_id>6acc4fb46645afa4ddadcdee</g:item_group_id>
@@ -34048,7 +34016,7 @@
           <g:product_type>找品牌 &gt; JLab｜耳機/麥克風/攝影機 &gt; JLab｜真無線藍牙耳機</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-01T04:01+0800</g:availability_date>
+          <g:availability_date>2027-01-02T04:02+0800</g:availability_date>
           <g:price>1980 TWD</g:price>
           <g:sale_price>1380 TWD</g:sale_price>
           <g:item_group_id>6aec2955ec83a6a654d98ab6</g:item_group_id>
@@ -34066,7 +34034,7 @@
           <g:product_type>找品牌 &gt; JLab｜耳機/麥克風/攝影機 &gt; JLab｜真無線藍牙耳機</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-01T04:01+0800</g:availability_date>
+          <g:availability_date>2027-01-02T04:02+0800</g:availability_date>
           <g:price>1980 TWD</g:price>
           <g:sale_price>1380 TWD</g:sale_price>
           <g:item_group_id>6aec2955ec83a6a654d98ab6</g:item_group_id>
@@ -34084,7 +34052,7 @@
           <g:product_type>找品牌 &gt; JLab｜耳機/麥克風/攝影機 &gt; JLab｜真無線藍牙耳機</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-01T04:01+0800</g:availability_date>
+          <g:availability_date>2027-01-02T04:02+0800</g:availability_date>
           <g:price>1980 TWD</g:price>
           <g:sale_price>1380 TWD</g:sale_price>
           <g:item_group_id>6aec2955ec83a6a654d98ab6</g:item_group_id>
@@ -34673,7 +34641,7 @@
           <g:product_type>找功能 / 按預算 &gt; 價格選選 &gt; $2000 ~ $2999</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-01T04:01+0800</g:availability_date>
+          <g:availability_date>2027-01-02T04:02+0800</g:availability_date>
           <g:price>3280 TWD</g:price>
           <g:sale_price>2249 TWD</g:sale_price>
           <g:item_group_id>6af6da2cad4012f104d0d319</g:item_group_id>
@@ -34691,7 +34659,7 @@
           <g:product_type>找功能 / 按預算 &gt; 價格選選 &gt; $2000 ~ $2999</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-01T04:01+0800</g:availability_date>
+          <g:availability_date>2027-01-02T04:02+0800</g:availability_date>
           <g:price>3280 TWD</g:price>
           <g:sale_price>2249 TWD</g:sale_price>
           <g:item_group_id>6af6da2cad4012f104d0d319</g:item_group_id>
@@ -35094,7 +35062,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6854d1577bee19001013f2d9/original.jpg?1750389079</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>1580 TWD</g:price>
           <g:sale_price>799 TWD</g:sale_price>
           <g:item_group_id>6afd62fbb5e09e00293ceffb</g:item_group_id>
@@ -35366,7 +35334,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/68ac187503121600188ced89/original.png?1756108916=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙喇叭</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>3984 TWD</g:sale_price>
           <g:item_group_id>6afd63e18b9f27000ff45ee9</g:item_group_id>

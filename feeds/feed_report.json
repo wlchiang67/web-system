@@ -7,7 +7,7 @@
   "cardo_acc": 31,
   "overear": 161,
   "speaker": 391,
-  "tws": 265,
+  "tws": 263,
   "hrm": 9,
   "kids_watch": 75,
   "kids_cam": 51,
@@ -35,7 +35,7 @@
  },
  "label1": {
   "(none)": 1113,
-  "outlet": 1039
+  "outlet": 1037
  },
  "brand": {
   "Ohuhu": 73,
@@ -50,7 +50,7 @@
   "Tribit": 55,
   "myFirst": 229,
   "Puro": 55,
-  "JLab": 308,
+  "JLab": 306,
   "Marshall": 73,
   "EarFun": 103,
   "Audio-Technica": 33,
@@ -82,7 +82,7 @@
   "Looki": 15
  },
  "label0_source": {
-  "title": 2136,
+  "title": 2134,
   "ptype": 5,
   "(none)": 11
  },
@@ -92,6 +92,6 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-02T17:15:29+08:00",
- "items": 2152
+ "generated_at": "2026-12-03T21:39:37+08:00",
+ "items": 2150
 }
