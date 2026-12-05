@@ -1,12 +1,12 @@
 {
  "label0": {
-  "marker": 71,
+  "marker": 70,
   "webcam": 30,
   "cardo_moto": 43,
   "kids_hp": 258,
   "cardo_acc": 31,
   "overear": 161,
-  "speaker": 387,
+  "speaker": 389,
   "tws": 263,
   "hrm": 9,
   "kids_watch": 75,
@@ -15,7 +15,7 @@
   "bone": 9,
   "3dpen": 39,
   "hearing": 7,
-  "open": 111,
+  "open": 121,
   "cardo_outdoor": 15,
   "wired": 13,
   "turntable": 3,
@@ -34,16 +34,16 @@
   "cardo_bike": 2
  },
  "label1": {
-  "(none)": 1117,
-  "outlet": 1029
+  "(none)": 1119,
+  "outlet": 1038
  },
  "brand": {
-  "Ohuhu": 71,
+  "Ohuhu": 70,
   "Coolpo": 9,
   "Cardo": 94,
   "iClever": 92,
   "(none)": 74,
-  "Cleer": 85,
+  "Cleer": 95,
   "Urbanista": 16,
   "Scosche": 21,
   "Marley": 39,
@@ -70,7 +70,7 @@
   "Ultimate Ears": 17,
   "Creative": 27,
   "Motorola": 15,
-  "Harman Kardon": 8,
+  "Harman Kardon": 10,
   "Cricut": 183,
   "Enya": 19,
   "LEXON": 12,
@@ -82,7 +82,7 @@
   "Looki": 15
  },
  "label0_source": {
-  "title": 2130,
+  "title": 2141,
   "ptype": 5,
   "(none)": 11
  },
@@ -92,6 +92,6 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-05T03:49:25+08:00",
- "items": 2146
+ "generated_at": "2026-12-06T03:26:10+08:00",
+ "items": 2157
 }
