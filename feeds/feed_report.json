@@ -26,7 +26,7 @@
   "transmitter": 18,
   "accessory": 57,
   "case": 75,
-  "cricut_machine": 63,
+  "cricut_machine": 64,
   "cricut_acc": 119,
   "guitar": 19,
   "cleaner": 13,
@@ -35,7 +35,7 @@
  },
  "label1": {
   "(none)": 1120,
-  "outlet": 1036
+  "outlet": 1037
  },
  "brand": {
   "Ohuhu": 70,
@@ -71,7 +71,7 @@
   "Creative": 27,
   "Motorola": 15,
   "Harman Kardon": 10,
-  "Cricut": 182,
+  "Cricut": 183,
   "Enya": 19,
   "LEXON": 12,
   "BUTTONS": 6,
@@ -82,7 +82,7 @@
   "Looki": 15
  },
  "label0_source": {
-  "title": 2140,
+  "title": 2141,
   "ptype": 5,
   "(none)": 11
  },
@@ -92,6 +92,6 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-09T06:30:24+08:00",
- "items": 2156
+ "generated_at": "2026-12-10T09:37:49+08:00",
+ "items": 2157
 }
