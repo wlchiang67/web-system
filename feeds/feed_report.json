@@ -9,7 +9,7 @@
   "speaker": 392,
   "tws": 263,
   "hrm": 9,
-  "kids_watch": 71,
+  "kids_watch": 72,
   "kids_cam": 51,
   "mic": 16,
   "bone": 9,
@@ -35,7 +35,7 @@
  },
  "label1": {
   "(none)": 1122,
-  "outlet": 1037
+  "outlet": 1038
  },
  "brand": {
   "Ohuhu": 72,
@@ -48,7 +48,7 @@
   "Scosche": 21,
   "Marley": 39,
   "Tribit": 55,
-  "myFirst": 225,
+  "myFirst": 226,
   "Puro": 55,
   "JLab": 303,
   "Marshall": 69,
@@ -82,7 +82,7 @@
   "Looki": 15
  },
  "label0_source": {
-  "title": 2143,
+  "title": 2144,
   "ptype": 5,
   "(none)": 11
  },
@@ -92,6 +92,6 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-11T12:33:23+08:00",
- "items": 2159
+ "generated_at": "2026-12-12T12:23:38+08:00",
+ "items": 2160
 }
