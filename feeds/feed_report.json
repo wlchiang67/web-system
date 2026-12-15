@@ -19,7 +19,7 @@
   "cardo_outdoor": 15,
   "wired": 13,
   "turntable": 3,
-  "travel": 78,
+  "travel": 77,
   "watchband": 71,
   "soundbar": 12,
   "(none)": 11,
@@ -35,7 +35,7 @@
  },
  "label1": {
   "(none)": 1123,
-  "outlet": 1038
+  "outlet": 1037
  },
  "brand": {
   "Ohuhu": 73,
@@ -60,7 +60,7 @@
   "Nuheara": 1,
   "JBL": 67,
   "OneOdio": 66,
-  "Skross": 75,
+  "Skross": 74,
   "Ampere": 3,
   "Apple": 34,
   "Philips": 27,
@@ -82,7 +82,7 @@
   "Looki": 15
  },
  "label0_source": {
-  "title": 2145,
+  "title": 2144,
   "ptype": 5,
   "(none)": 11
  },
@@ -92,6 +92,6 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-14T10:34:24+08:00",
- "items": 2161
+ "generated_at": "2026-12-15T16:48:56+08:00",
+ "items": 2160
 }
