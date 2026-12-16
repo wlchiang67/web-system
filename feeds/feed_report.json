@@ -1,13 +1,13 @@
 {
  "label0": {
-  "marker": 73,
+  "marker": 78,
   "webcam": 30,
-  "cardo_moto": 43,
-  "kids_hp": 258,
+  "cardo_moto": 45,
+  "kids_hp": 270,
   "cardo_acc": 31,
   "overear": 161,
-  "speaker": 392,
-  "tws": 263,
+  "speaker": 396,
+  "tws": 265,
   "hrm": 9,
   "kids_watch": 72,
   "kids_cam": 51,
@@ -15,7 +15,7 @@
   "bone": 9,
   "3dpen": 39,
   "hearing": 7,
-  "open": 121,
+  "open": 123,
   "cardo_outdoor": 15,
   "wired": 13,
   "turntable": 3,
@@ -26,7 +26,7 @@
   "transmitter": 18,
   "accessory": 57,
   "case": 75,
-  "cricut_machine": 65,
+  "cricut_machine": 66,
   "cricut_acc": 119,
   "guitar": 19,
   "cleaner": 13,
@@ -34,24 +34,24 @@
   "cardo_bike": 2
  },
  "label1": {
-  "(none)": 1123,
-  "outlet": 1037
+  "(none)": 1126,
+  "outlet": 1062
  },
  "brand": {
-  "Ohuhu": 73,
+  "Ohuhu": 78,
   "Coolpo": 9,
-  "Cardo": 94,
-  "iClever": 95,
+  "Cardo": 96,
+  "iClever": 107,
   "(none)": 74,
-  "Cleer": 94,
+  "Cleer": 96,
   "Urbanista": 16,
   "Scosche": 21,
   "Marley": 39,
   "Tribit": 55,
   "myFirst": 226,
   "Puro": 55,
-  "JLab": 303,
-  "Marshall": 69,
+  "JLab": 305,
+  "Marshall": 73,
   "EarFun": 103,
   "Audio-Technica": 37,
   "Kaibo": 10,
@@ -71,7 +71,7 @@
   "Creative": 27,
   "Motorola": 15,
   "Harman Kardon": 10,
-  "Cricut": 184,
+  "Cricut": 185,
   "Enya": 19,
   "LEXON": 12,
   "BUTTONS": 6,
@@ -82,7 +82,7 @@
   "Looki": 15
  },
  "label0_source": {
-  "title": 2144,
+  "title": 2172,
   "ptype": 5,
   "(none)": 11
  },
@@ -92,6 +92,6 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-15T16:48:56+08:00",
- "items": 2160
+ "generated_at": "2026-12-16T13:07:28+08:00",
+ "items": 2188
 }
