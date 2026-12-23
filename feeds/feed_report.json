@@ -1,6 +1,6 @@
 {
  "label0": {
-  "marker": 78,
+  "marker": 80,
   "webcam": 30,
   "cardo_moto": 45,
   "kids_hp": 275,
@@ -34,11 +34,11 @@
   "cardo_bike": 2
  },
  "label1": {
-  "(none)": 1131,
+  "(none)": 1133,
   "outlet": 1062
  },
  "brand": {
-  "Ohuhu": 78,
+  "Ohuhu": 80,
   "Coolpo": 9,
   "Cardo": 96,
   "iClever": 112,
@@ -82,7 +82,7 @@
   "Looki": 15
  },
  "label0_source": {
-  "title": 2177,
+  "title": 2179,
   "ptype": 5,
   "(none)": 11
  },
@@ -92,6 +92,6 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-23T02:05:14+08:00",
- "items": 2193
+ "generated_at": "2026-12-24T02:01:35+08:00",
+ "items": 2195
 }
