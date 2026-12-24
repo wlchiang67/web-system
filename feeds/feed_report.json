@@ -7,22 +7,22 @@
   "cardo_acc": 31,
   "overear": 161,
   "speaker": 396,
-  "tws": 265,
+  "tws": 277,
   "hrm": 9,
-  "kids_watch": 72,
-  "kids_cam": 51,
+  "kids_watch": 76,
+  "kids_cam": 55,
   "mic": 16,
   "bone": 9,
   "3dpen": 39,
   "hearing": 7,
-  "open": 123,
+  "open": 125,
   "cardo_outdoor": 15,
   "wired": 13,
   "turntable": 3,
   "travel": 77,
   "watchband": 71,
   "soundbar": 12,
-  "(none)": 11,
+  "(none)": 12,
   "transmitter": 18,
   "accessory": 57,
   "case": 75,
@@ -35,7 +35,7 @@
  },
  "label1": {
   "(none)": 1133,
-  "outlet": 1062
+  "outlet": 1085
  },
  "brand": {
   "Ohuhu": 80,
@@ -43,14 +43,14 @@
   "Cardo": 96,
   "iClever": 112,
   "(none)": 74,
-  "Cleer": 96,
+  "Cleer": 98,
   "Urbanista": 16,
   "Scosche": 21,
   "Marley": 39,
   "Tribit": 55,
-  "myFirst": 226,
+  "myFirst": 234,
   "Puro": 55,
-  "JLab": 305,
+  "JLab": 318,
   "Marshall": 73,
   "EarFun": 103,
   "Audio-Technica": 37,
@@ -82,9 +82,9 @@
   "Looki": 15
  },
  "label0_source": {
-  "title": 2179,
+  "title": 2201,
   "ptype": 5,
-  "(none)": 11
+  "(none)": 12
  },
  "unlabeled_instock": [
   "KeySmart SmartLock 智慧定位 TSA 密碼海關鎖",
@@ -92,6 +92,477 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-24T02:01:35+08:00",
- "items": 2195
+ "generated_at": "2026-12-24T11:15:36+08:00",
+ "items": 2218,
+ "csv": {
+  "generated_at": "2026-12-24T11:15:36+08:00",
+  "total_items": 2218,
+  "csv_exported_items": 2144,
+  "ads_eligible_items": 851,
+  "ads_ineligible_items": 1293,
+  "excluded_items": 74,
+  "duplicate_ids": 0,
+  "missing_required_fields": {
+   "brand": 74
+  },
+  "out_of_stock_items": 447,
+  "outlet_items": 1032,
+  "eligible_by_brand": {
+   "Cricut": 115,
+   "JLab": 87,
+   "myFirst": 76,
+   "Cardo": 50,
+   "Tech21": 44,
+   "Marshall": 33,
+   "Ohuhu": 31,
+   "EarFun": 30,
+   "Audio-Technica": 30,
+   "Skross": 30,
+   "Apple": 30,
+   "iClever": 28,
+   "Cleer": 25,
+   "JBL": 25,
+   "OneOdio": 22,
+   "Audio Pro": 18,
+   "Tribit": 16,
+   "Ultimate Ears": 16,
+   "Decoded": 16,
+   "DOSHISHA": 14,
+   "Marley": 13,
+   "Puro": 13,
+   "Philips": 9,
+   "Creative": 9,
+   "LEXON": 9,
+   "Scosche": 8,
+   "Harman Kardon": 8,
+   "Whoosh": 8,
+   "Enya": 7,
+   "Looki": 6,
+   "OXS": 5,
+   "Motorola": 5,
+   "Coolpo": 3,
+   "Urbanista": 3,
+   "1Mii": 3,
+   "Kaibo": 2,
+   "BUTTONS": 2,
+   "BeHear": 1,
+   "Ampere": 1
+  },
+  "eligible_by_category": {
+   "speaker": 140,
+   "tws": 81,
+   "cricut_acc": 70,
+   "overear": 66,
+   "kids_hp": 62,
+   "case": 52,
+   "cricut_machine": 45,
+   "accessory": 36,
+   "open": 35,
+   "marker": 31,
+   "watchband": 30,
+   "travel": 29,
+   "cardo_acc": 26,
+   "kids_watch": 25,
+   "kids_cam": 18,
+   "cardo_moto": 15,
+   "3dpen": 13,
+   "webcam": 10,
+   "wired": 10,
+   "mic": 9,
+   "cleaner": 8,
+   "transmitter": 7,
+   "guitar": 7,
+   "camera": 6,
+   "cardo_outdoor": 5,
+   "hrm": 4,
+   "soundbar": 4,
+   "hearing": 2,
+   "(none)": 2,
+   "turntable": 1,
+   "bone": 1,
+   "cardo_bike": 1
+  },
+  "ineligible_reasons": {
+   "無庫存": 450,
+   "非全新品": 1018,
+   "福利品(outlet)": 1032,
+   "標題含福利品等字樣": 1027
+  },
+  "with_sale_price": 1897,
+  "sale_price_cleared_out_of_window": 155,
+  "excluded": [
+   {
+    "item_id": "631802f00b5b7e0013274c1d:631802f055e2fe0010117588",
+    "title": "PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "631802f00b5b7e0013274c1d:631802f055e2fe0010117589",
+    "title": "PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "631802f00b5b7e0013274c1d:631802f055e2fe001011758a",
+    "title": "PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "631802f00b5b7e0013274c1d:631802f055e2fe001011758b",
+    "title": "PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "631802f00b5b7e0013274c1d:6392d8777d0eaa001bc933a3",
+    "title": "PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "631802f00b5b7e0013274c1d:6392d8777d0eaa001bc933a4",
+    "title": "PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8a:6319685cb07c380001e9a2be",
+    "title": "【福利品】PuroQuiets 降噪無線兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8a:6319685cb07c380001e9a2c0",
+    "title": "【福利品】PuroQuiets 降噪無線兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8a:6319685cb07c380001e9a2c3",
+    "title": "【福利品】PuroQuiets 降噪無線兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8a:6319685cb07c380001e9a2c8",
+    "title": "【福利品】PuroQuiets 降噪無線兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8e:6319685cb07c380001e9a2c7",
+    "title": "【福利品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8e:6319685cb07c380001e9a2d5",
+    "title": "【福利品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8e:6319685cb07c380001e9a2d8",
+    "title": "【福利品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8e:63be86b04618be07cb328ffd",
+    "title": "【福利品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8e:63be86b04618be07cb328ffe",
+    "title": "【福利品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "63196858bf9b0e0001040a8e:63be86b04618be07cb328fff",
+    "title": "【福利品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6615f800a54fb1001a5f722e",
+    "title": "【瑞士Skross】旅行必備組",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "661cfb8faaad75000e74ff8a",
+    "title": "【瑞士Skross】舒適旅行組",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "661e1972db86410014a6e2f7",
+    "title": "【瑞士Skross】旅行Type C快充組",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "661e1ec22a9bee000e1bf726",
+    "title": "【瑞士Skross】旅行三合一快充組",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66715af6147dd9001933ac6e:668de3e4e19cbd00120a4be8",
+    "title": "【盒損品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66715af6147dd9001933ac6e:668de3e4e19cbd00120a4be9",
+    "title": "【盒損品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66715af6147dd9001933ac6e:66b2d392e8aef200151d863c",
+    "title": "【盒損品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66715af6147dd9001933ac6e:66f52af872961c000a6e818d",
+    "title": "【盒損品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66715af6147dd9001933ac6e:67a31e59b5e447000ac35dcd",
+    "title": "【盒損品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66715af6147dd9001933ac6e:6a1e466a6a6aea00164a0722",
+    "title": "【盒損品】PuroBasic 兒童耳機",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66cd9cf75d667b000d7952a9:66cd9cf7d668b6f9606974fe",
+    "title": "【福利品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66cd9cf75d667b000d7952a9:66cd9cf7d668b6f9606974ff",
+    "title": "【福利品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66cd9cf75d667b000d7952a9:671745b904537e0008c59e0e",
+    "title": "【福利品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66cd9cf75d667b000d7952a9:671745b904537e0008c59e0f",
+    "title": "【福利品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66cd9da5708b7b828c0524dd:66cd9da573b2d7000c3bf3ba",
+    "title": "【福利品】【NINE WEST】Apple watch 經典LOGO不鏽鋼蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5c7cf7f9ff83c78349dc:66de5c7ce39ef7000cdd030b",
+    "title": "【盒損品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5c7cf7f9ff83c78349dc:66de5c7ce39ef7000cdd030c",
+    "title": "【盒損品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5c7cf7f9ff83c78349dc:66de5c7ce39ef7000cdd030d",
+    "title": "【盒損品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5c7cf7f9ff83c78349dc:66de5c7ce39ef7000cdd030e",
+    "title": "【盒損品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5c7cf7f9ff83c78349dc:66de5c7ce39ef7000cdd030f",
+    "title": "【盒損品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5c7cf7f9ff83c78349dc:66de5c7ce39ef7000cdd0310",
+    "title": "【盒損品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5c7cf7f9ff83c78349dc:66de5c7ce39ef7000cdd0311",
+    "title": "【盒損品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5c7cf7f9ff83c78349dc:66de5c7ce39ef7000cdd0312",
+    "title": "【盒損品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5d2ebd39d854a2ecdf38:66de5d2ea5b6d3000fee5bdd",
+    "title": "【盒損品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5d2ebd39d854a2ecdf38:66de5d2ea5b6d3000fee5bde",
+    "title": "【盒損品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5d2ebd39d854a2ecdf38:66de5d2ea5b6d3000fee5bdf",
+    "title": "【盒損品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5d2ebd39d854a2ecdf38:66de5d2ea5b6d3000fee5be0",
+    "title": "【盒損品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5d2ebd39d854a2ecdf38:66de5d2ea5b6d3000fee5be1",
+    "title": "【盒損品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "66de5d2ebd39d854a2ecdf38:66de5d2ea5b6d3000fee5be2",
+    "title": "【盒損品】【NINE WEST】Apple watch 時尚拼接蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6763e0189f38780010f56b8f:6763e0185d9325000b9c5526",
+    "title": "【盒損品】【NINE WEST】Apple watch 經典LOGO不鏽鋼蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6763e0189f38780010f56b8f:6763e0185d9325000b9c5527",
+    "title": "【盒損品】【NINE WEST】Apple watch 經典LOGO不鏽鋼蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6763e0189f38780010f56b8f:6763e0185d9325000b9c5528",
+    "title": "【盒損品】【NINE WEST】Apple watch 經典LOGO不鏽鋼蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6763e0189f38780010f56b8f:6763e0185d9325000b9c5529",
+    "title": "【盒損品】【NINE WEST】Apple watch 經典LOGO不鏽鋼蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6763e0189f38780010f56b8f:6763e0185d9325000b9c552a",
+    "title": "【盒損品】【NINE WEST】Apple watch 經典LOGO不鏽鋼蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6763e0189f38780010f56b8f:6763e0185d9325000b9c552b",
+    "title": "【盒損品】【NINE WEST】Apple watch 經典LOGO不鏽鋼蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681440ccf562d9000f889bf3:681440ccb4542900108df4b2",
+    "title": "【盒損品】【Steve Madden】Apple watch 金屬編織蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681440ccf562d9000f889bf3:681440ccb4542900108df4b3",
+    "title": "【盒損品】【Steve Madden】Apple watch 金屬編織蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681444b7e3a2a600117adcec:681444b7e424fc2aa1829afe",
+    "title": "【福利品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681444b7e3a2a600117adcec:681444b7e424fc2aa1829aff",
+    "title": "【福利品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681444b7e3a2a600117adcec:681444b7e424fc2aa1829b00",
+    "title": "【福利品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681444b7e3a2a600117adcec:681444b7e424fc2aa1829b01",
+    "title": "【福利品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681444b7e3a2a600117adcec:681444b7e424fc2aa1829b02",
+    "title": "【福利品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681444b7e3a2a600117adcec:681444b7e424fc2aa1829b03",
+    "title": "【福利品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681444b7e3a2a600117adcec:681444b7e424fc2aa1829b04",
+    "title": "【福利品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "681444b7e3a2a600117adcec:681444b7e424fc2aa1829b05",
+    "title": "【福利品】【NINE WEST】Apple watch 質感鍊條蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "686cdefc65d6370011507990:686cdefce80b88000b56dd1e",
+    "title": "【福利品】【Steve Madden】Apple watch 金屬編織蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "686cdefc65d6370011507990:686cdefce80b88000b56dd1f",
+    "title": "【福利品】【Steve Madden】Apple watch 金屬編織蘋果錶帶",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "68ac34ad256c9f0012bdbe34:68ac34adb15e910008fda74c",
+    "title": "ADAMOUTDOOR 隨身 機能冰鎮 手持風扇",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "68ac34ad256c9f0012bdbe34:68ac34adb15e910008fda74d",
+    "title": "ADAMOUTDOOR 隨身 機能冰鎮 手持風扇",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "68ac34ad256c9f0012bdbe34:68ac34adb15e910008fda74e",
+    "title": "ADAMOUTDOOR 隨身 機能冰鎮 手持風扇",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6a263d84d119d90c8e8fa717:6a263d83dd61230014b0684e",
+    "title": "HUMAN POWER HU-KZ09 摺疊頸掛式製冷風扇",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6a263d84d119d90c8e8fa717:6a263d83dd61230014b0684f",
+    "title": "HUMAN POWER HU-KZ09 摺疊頸掛式製冷風扇",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6a583cf89e95a9b376689e45:6a583cf84a68df001240474b",
+    "title": "ACER 宏碁 47W GaN氮化鎵 萬國旅行轉接頭 PD快充萬用充(3C1A+1插座)",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6a583cf89e95a9b376689e45:6a583cf84a68df001240474c",
+    "title": "ACER 宏碁 47W GaN氮化鎵 萬國旅行轉接頭 PD快充萬用充(3C1A+1插座)",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6ad03a7815106b2b24b36aff:6ad03a7828ff650009c1650e",
+    "title": "KeySmart SmartLock 智慧定位 TSA 密碼海關鎖",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6ad03a7815106b2b24b36aff:6ad03a7828ff650009c1650f",
+    "title": "KeySmart SmartLock 智慧定位 TSA 密碼海關鎖",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6ad1e3a7b871074ad0a27729:6ad1e3a7366d3e000d0cea6b",
+    "title": "KeySmart SmartCard Gen 3 定位防丟追蹤器",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6ad1e3a7b871074ad0a27729:6ad1e3a7366d3e000d0cea6c",
+    "title": "KeySmart SmartCard Gen 3 定位防丟追蹤器",
+    "reason": "缺必填或格式不符：brand"
+   }
+  ],
+  "csv_file_size": 1862466,
+  "validation_status": "ok"
+ }
 }

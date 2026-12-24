@@ -27,8 +27,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>29800 TWD</g:price>
-          <g:sale_price>19380 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>18410 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63171061321a1000222517da</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Coolpo</g:brand>
@@ -569,8 +569,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>7280 TWD</g:price>
-          <g:sale_price>4230 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>4020 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63185433f82fcf00164932d8</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -587,8 +587,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>7280 TWD</g:price>
-          <g:sale_price>4230 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>4020 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63185433f82fcf00164932d8</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -605,8 +605,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>7280 TWD</g:price>
-          <g:sale_price>4230 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>4020 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63185433f82fcf00164932d8</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -725,7 +725,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>3280 TWD</g:price>
           <g:sale_price>2680 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63186b0b22a0e10028662ad7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Scosche</g:brand>
@@ -742,8 +742,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>3280 TWD</g:price>
-          <g:sale_price>2410 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2290 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63186b0b22a0e10028662ad7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Scosche</g:brand>
@@ -2606,7 +2606,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2000 TWD</g:price>
           <g:sale_price>1570 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>635902fcaf2847001fec94c7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -2624,7 +2624,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2000 TWD</g:price>
           <g:sale_price>1570 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>635902fcaf2847001fec94c7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -2642,7 +2642,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2000 TWD</g:price>
           <g:sale_price>1570 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>635902fcaf2847001fec94c7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -2660,7 +2660,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2000 TWD</g:price>
           <g:sale_price>1570 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>635902fcaf2847001fec94c7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -3075,7 +3075,7 @@
           <g:availability>in stock</g:availability>
           <g:price>11900 TWD</g:price>
           <g:sale_price>8610 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63c8fa6a6367810011cb3f39</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -3093,7 +3093,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>11900 TWD</g:price>
           <g:sale_price>9900 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63c8fa6a6367810011cb3f39</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -3111,7 +3111,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>11900 TWD</g:price>
           <g:sale_price>9900 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63c8fa6a6367810011cb3f39</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -3129,7 +3129,7 @@
           <g:availability>in stock</g:availability>
           <g:price>11900 TWD</g:price>
           <g:sale_price>9900 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>63c8fa6a6367810011cb3f39</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -3638,7 +3638,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/63195137b472a8002e89e272/original.jpg?1662603574</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙喇叭</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>out of stock</g:availability>
+          <g:availability>in stock</g:availability>
           <g:price>6980 TWD</g:price>
           <g:sale_price>1899 TWD</g:sale_price>
           <g:item_group_id>64191175a66927001a57996d</g:item_group_id>
@@ -3887,7 +3887,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>4680 TWD</g:price>
           <g:sale_price>1499 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6459e14d9a0460001d37b194</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -3904,8 +3904,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>4680 TWD</g:price>
-          <g:sale_price>1270 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1210 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6459e14d9a0460001d37b194</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -3955,8 +3955,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>5680 TWD</g:price>
-          <g:sale_price>1950 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1850 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>645cba46bce4760011650f10</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -3973,8 +3973,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>5680 TWD</g:price>
-          <g:sale_price>1950 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1850 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>645cba46bce4760011650f10</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -3992,7 +3992,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5280 TWD</g:price>
           <g:sale_price>1999 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>645dd4fd90c7d60020504b25</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -4009,8 +4009,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>5280 TWD</g:price>
-          <g:sale_price>1690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1610 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>645dd4fd90c7d60020504b25</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -4028,7 +4028,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5280 TWD</g:price>
           <g:sale_price>1999 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>645dd4fd90c7d60020504b25</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -4046,7 +4046,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5280 TWD</g:price>
           <g:sale_price>1999 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>645dd4fd90c7d60020504b25</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -4180,7 +4180,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6476e635e528d7000e4b8451/original.jpg?1685513781</g:image_link>
           <g:product_type>找品牌 &gt; myFirst｜兒童手錶/耳機/相機 &gt; myFirst｜兒童手錶</g:product_type>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>3999 TWD</g:sale_price>
           <g:sale_price_effective_date>2026-12-15T00:00+0800/2026-12-26T00:00+0800</g:sale_price_effective_date>
@@ -5752,7 +5752,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1280 TWD</g:price>
           <g:sale_price>700 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6502a06aee62d4001a6f3326</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ohuhu</g:brand>
@@ -5920,7 +5920,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
           <g:sale_price>1180 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>65291a1c2406a20011275003</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>OneOdio</g:brand>
@@ -5937,8 +5937,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
-          <g:sale_price>1060 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1010 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>65291a1c2406a20011275003</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>OneOdio</g:brand>
@@ -5956,7 +5956,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
           <g:sale_price>1180 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>65291a1c2406a20011275003</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>OneOdio</g:brand>
@@ -6156,7 +6156,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/65644ebf16a92c001a12bff2/original.jpg?1701072574</g:image_link>
           <g:product_type>找商品 &gt; 藍牙耳機 &gt; 真無線藍牙耳機</g:product_type>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>3280 TWD</g:price>
           <g:sale_price>1599 TWD</g:sale_price>
           <g:item_group_id>653b68cca4b5eb000e0fb688</g:item_group_id>
@@ -6307,8 +6307,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>980 TWD</g:price>
-          <g:sale_price>700 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>660 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>655b1f84a79e37001d87f0d7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Skross</g:brand>
@@ -7453,8 +7453,8 @@
           <g:condition>new</g:condition>
           <g:availability>out of stock</g:availability>
           <g:price>6980 TWD</g:price>
-          <g:sale_price>3599 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>3420 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>658bf13e75585f0020655145</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JLab</g:brand>
@@ -7653,8 +7653,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>15800 TWD</g:price>
-          <g:sale_price>10620 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>10090 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>659badebd8756b000e94d011</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Philips</g:brand>
@@ -7820,8 +7820,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1180 TWD</g:price>
-          <g:sale_price>760 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>720 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>65ba1c0b4059b900178a0424</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Skross</g:brand>
@@ -8152,8 +8152,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>3580 TWD</g:price>
-          <g:sale_price>1930 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1830 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>660380d0ea786800235393f8</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>OneOdio</g:brand>
@@ -8607,7 +8607,7 @@
           <g:availability>in stock</g:availability>
           <g:price>899 TWD</g:price>
           <g:sale_price>610 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>662b06e5184bdf0023370961</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -8741,8 +8741,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>3180 TWD</g:price>
-          <g:sale_price>2500 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2380 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>662f4864e0a1b40011df6531</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Philips</g:brand>
@@ -8758,8 +8758,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2780 TWD</g:price>
-          <g:sale_price>1690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1610 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>662f48af8e4fcf0014c54dac</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Philips</g:brand>
@@ -8792,7 +8792,7 @@
           <g:availability>in stock</g:availability>
           <g:price>998 TWD</g:price>
           <g:sale_price>960 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6639d46351a908001aa522b0</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -8810,7 +8810,7 @@
           <g:availability>in stock</g:availability>
           <g:price>998 TWD</g:price>
           <g:sale_price>960 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6639d46351a908001aa522b0</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -8828,7 +8828,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>998 TWD</g:price>
           <g:sale_price>998 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6639d46351a908001aa522b0</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -8910,7 +8910,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3990 TWD</g:price>
           <g:sale_price>3500 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>663c825a8eac5100104ebe3d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -8928,7 +8928,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3990 TWD</g:price>
           <g:sale_price>3500 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>663c825a8eac5100104ebe3d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -10054,8 +10054,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>4400 TWD</g:price>
-          <g:sale_price>3580 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>3400 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>668fb225f22ca90019cfa176</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -10072,8 +10072,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>4400 TWD</g:price>
-          <g:sale_price>3580 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>3400 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>668fb225f22ca90019cfa176</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -12377,7 +12377,7 @@
           <g:availability>in stock</g:availability>
           <g:price>6490 TWD</g:price>
           <g:sale_price>5580 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e2970389545400105f48f8</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -12395,7 +12395,7 @@
           <g:availability>in stock</g:availability>
           <g:price>6490 TWD</g:price>
           <g:sale_price>5580 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e2970389545400105f48f8</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -12413,7 +12413,7 @@
           <g:availability>in stock</g:availability>
           <g:price>6490 TWD</g:price>
           <g:sale_price>5580 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e2970389545400105f48f8</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -12549,7 +12549,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3680 TWD</g:price>
           <g:sale_price>2680 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7a7a9b63c3d000d40f0c3</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -12567,7 +12567,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>3680 TWD</g:price>
           <g:sale_price>2980 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7a7a9b63c3d000d40f0c3</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -12585,7 +12585,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3680 TWD</g:price>
           <g:sale_price>2680 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7a7a9b63c3d000d40f0c3</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -12603,7 +12603,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>3680 TWD</g:price>
           <g:sale_price>2980 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7a7a9b63c3d000d40f0c3</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -12621,7 +12621,7 @@
           <g:availability>in stock</g:availability>
           <g:price>4990 TWD</g:price>
           <g:sale_price>4110 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7aa78444e1a001028546a</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -12639,7 +12639,7 @@
           <g:availability>in stock</g:availability>
           <g:price>4990 TWD</g:price>
           <g:sale_price>4110 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7aa78444e1a001028546a</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -12657,7 +12657,7 @@
           <g:availability>in stock</g:availability>
           <g:price>4990 TWD</g:price>
           <g:sale_price>4110 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7aa78444e1a001028546a</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -12675,7 +12675,7 @@
           <g:availability>in stock</g:availability>
           <g:price>4990 TWD</g:price>
           <g:sale_price>4110 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7aa78444e1a001028546a</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -12693,7 +12693,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2790 TWD</g:price>
           <g:sale_price>2380 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7ad05b54d620022b3525d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -12711,7 +12711,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2790 TWD</g:price>
           <g:sale_price>2380 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7ad05b54d620022b3525d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -12729,7 +12729,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2790 TWD</g:price>
           <g:sale_price>2380 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7ad05b54d620022b3525d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -12747,7 +12747,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2790 TWD</g:price>
           <g:sale_price>2380 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7ad05b54d620022b3525d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -12765,7 +12765,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>2790 TWD</g:price>
           <g:sale_price>2380 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66e7ad05b54d620022b3525d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -13174,7 +13174,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1580 TWD</g:price>
           <g:sale_price>720 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66fa1f4e266890000d56662c</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Motorola</g:brand>
@@ -13191,7 +13191,7 @@
           <g:availability>in stock</g:availability>
           <g:price>6990 TWD</g:price>
           <g:sale_price>5690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66fa784b88e5fa000e2477bc</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -13209,7 +13209,7 @@
           <g:availability>in stock</g:availability>
           <g:price>6990 TWD</g:price>
           <g:sale_price>5690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66fa784b88e5fa000e2477bc</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -13227,7 +13227,7 @@
           <g:availability>in stock</g:availability>
           <g:price>6990 TWD</g:price>
           <g:sale_price>5690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66fa784b88e5fa000e2477bc</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -13245,7 +13245,7 @@
           <g:availability>in stock</g:availability>
           <g:price>6990 TWD</g:price>
           <g:sale_price>5690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>66fa784b88e5fa000e2477bc</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -13600,7 +13600,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2190 TWD</g:price>
           <g:sale_price>1910 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>671a09f55d5fe5000db416bb</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -13618,7 +13618,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2190 TWD</g:price>
           <g:sale_price>1910 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>671a09f55d5fe5000db416bb</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -13636,7 +13636,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2190 TWD</g:price>
           <g:sale_price>1910 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>671a09f55d5fe5000db416bb</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -13654,7 +13654,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2190 TWD</g:price>
           <g:sale_price>1910 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>671a09f55d5fe5000db416bb</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Ultimate Ears</g:brand>
@@ -13671,8 +13671,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2650 TWD</g:price>
-          <g:sale_price>2260 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2150 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>671f46910e9f0f000f480334</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -13689,8 +13689,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2650 TWD</g:price>
-          <g:sale_price>2260 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2150 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>671f46910e9f0f000f480334</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -14314,7 +14314,7 @@
           <g:availability>in stock</g:availability>
           <g:price>580 TWD</g:price>
           <g:sale_price>440 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>672c685d0d1166000b88ac27</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Skross</g:brand>
@@ -14464,7 +14464,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/67234b6d30628e00103980af/original.jpg?1730366317</g:image_link>
           <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙喇叭</g:product_type>
           <g:condition>refurbished</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>2980 TWD</g:price>
           <g:sale_price>2159 TWD</g:sale_price>
           <g:item_group_id>673447efe8041e000fe40768</g:item_group_id>
@@ -14858,7 +14858,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1080 TWD</g:price>
           <g:sale_price>899 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>675167008d3229000eaf611b</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>iClever</g:brand>
@@ -14875,8 +14875,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1080 TWD</g:price>
-          <g:sale_price>760 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>720 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>675167008d3229000eaf611b</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>iClever</g:brand>
@@ -15244,7 +15244,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2380 TWD</g:price>
           <g:sale_price>1560 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>67629325d71d48000ac71b41</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>OneOdio</g:brand>
@@ -15262,7 +15262,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2380 TWD</g:price>
           <g:sale_price>1560 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>67629325d71d48000ac71b41</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>OneOdio</g:brand>
@@ -16433,7 +16433,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/67e4ac0ea753b4001015db0a/original.jpg?1743039502</g:image_link>
           <g:product_type>找品牌 &gt; myFirst｜兒童手錶/耳機/相機</g:product_type>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>4980 TWD</g:price>
           <g:sale_price>3899 TWD</g:sale_price>
           <g:item_group_id>67ada0f70c8f80000d165d3a</g:item_group_id>
@@ -16520,7 +16520,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2680 TWD</g:price>
           <g:sale_price>1350 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>67b691f14b1197000a0a06a9</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>OneOdio</g:brand>
@@ -16538,7 +16538,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2680 TWD</g:price>
           <g:sale_price>1350 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>67b691f14b1197000a0a06a9</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>OneOdio</g:brand>
@@ -17671,7 +17671,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/682ee201565784000c3b12eb/original.jpg?1747902977</g:image_link>
           <g:product_type>找商品 &gt; 兒童專區 &gt; 兒童耳機</g:product_type>
           <g:condition>new</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>1580 TWD</g:price>
           <g:sale_price>1280 TWD</g:sale_price>
           <g:item_group_id>67f7830be5da67000e7d88e9</g:item_group_id>
@@ -19143,7 +19143,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3290 TWD</g:price>
           <g:sale_price>2680 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>681b10a02cf253000dec852f</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Creative</g:brand>
@@ -19160,8 +19160,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>3290 TWD</g:price>
-          <g:sale_price>2270 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2160 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>681b10a02cf253000dec852f</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Creative</g:brand>
@@ -19959,8 +19959,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>3500 TWD</g:price>
-          <g:sale_price>2830 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2690 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6821ad5036d001000de29dc7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -19977,8 +19977,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>3500 TWD</g:price>
-          <g:sale_price>2830 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2690 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6821ad5036d001000de29dc7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -19996,7 +19996,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1500 TWD</g:price>
           <g:sale_price>1240 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6821c8a83b26e6000c8839d0</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -20014,7 +20014,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1500 TWD</g:price>
           <g:sale_price>1240 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6821c8a83b26e6000c8839d0</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -20733,7 +20733,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6684ee758847350013d8daed/original.jpg?1719987828</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>6980 TWD</g:price>
           <g:sale_price>2599 TWD</g:sale_price>
           <g:item_group_id>6847ba4287d67c000f2162a5</g:item_group_id>
@@ -21258,7 +21258,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1580 TWD</g:price>
           <g:sale_price>870 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6854d1a782b848000b585bee</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marley</g:brand>
@@ -21276,7 +21276,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1580 TWD</g:price>
           <g:sale_price>999 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6854d1a782b848000b585bee</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marley</g:brand>
@@ -21294,7 +21294,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3980 TWD</g:price>
           <g:sale_price>2030 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6858f654ee8316000ecb3970</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marley</g:brand>
@@ -21312,7 +21312,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3980 TWD</g:price>
           <g:sale_price>2399 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6858f654ee8316000ecb3970</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marley</g:brand>
@@ -21381,7 +21381,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3680 TWD</g:price>
           <g:sale_price>2020 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68592a2640423d0011a05198</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marley</g:brand>
@@ -21399,7 +21399,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3680 TWD</g:price>
           <g:sale_price>2299 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68592a2640423d0011a05198</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marley</g:brand>
@@ -21417,7 +21417,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3680 TWD</g:price>
           <g:sale_price>2020 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68592a2640423d0011a05198</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marley</g:brand>
@@ -22334,7 +22334,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5680 TWD</g:price>
           <g:sale_price>2800 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6889bbc1e2be1a000cfaf49b</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Creative</g:brand>
@@ -23160,7 +23160,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4050 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JBL</g:brand>
@@ -23178,7 +23178,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4050 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JBL</g:brand>
@@ -23196,7 +23196,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4050 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JBL</g:brand>
@@ -23214,7 +23214,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4050 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JBL</g:brand>
@@ -23232,7 +23232,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4050 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JBL</g:brand>
@@ -23250,7 +23250,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4050 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JBL</g:brand>
@@ -23268,7 +23268,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4050 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JBL</g:brand>
@@ -23286,7 +23286,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4050 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JBL</g:brand>
@@ -23304,7 +23304,7 @@
           <g:availability>in stock</g:availability>
           <g:price>5980 TWD</g:price>
           <g:sale_price>4050 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68ac18b1262491000a095f1e</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>JBL</g:brand>
@@ -23947,7 +23947,7 @@
           <g:availability>in stock</g:availability>
           <g:price>990 TWD</g:price>
           <g:sale_price>900 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68c7d31ff7974c00164f8b75</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -23965,7 +23965,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>990 TWD</g:price>
           <g:sale_price>990 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68c7d31ff7974c00164f8b75</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -23983,7 +23983,7 @@
           <g:availability>in stock</g:availability>
           <g:price>990 TWD</g:price>
           <g:sale_price>900 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68c7d31ff7974c00164f8b75</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -24001,7 +24001,7 @@
           <g:availability>in stock</g:availability>
           <g:price>990 TWD</g:price>
           <g:sale_price>900 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68c7d31ff7974c00164f8b75</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -24019,7 +24019,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>2690 TWD</g:price>
           <g:sale_price>2690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68c7d883d454d700185c9eb7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -24037,7 +24037,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2690 TWD</g:price>
           <g:sale_price>2280 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68c7d883d454d700185c9eb7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -24055,7 +24055,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2690 TWD</g:price>
           <g:sale_price>2280 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68c7d883d454d700185c9eb7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -24073,7 +24073,7 @@
           <g:availability>out of stock</g:availability>
           <g:price>2690 TWD</g:price>
           <g:sale_price>2690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>68c7d883d454d700185c9eb7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -24936,8 +24936,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1799 TWD</g:price>
-          <g:sale_price>1520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1440 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>691189223c738f0016e6d9ce</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -24954,8 +24954,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1799 TWD</g:price>
-          <g:sale_price>1520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1440 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>691189223c738f0016e6d9ce</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -24972,8 +24972,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1799 TWD</g:price>
-          <g:sale_price>1520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1440 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>691189223c738f0016e6d9ce</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -24990,8 +24990,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1799 TWD</g:price>
-          <g:sale_price>1610 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1530 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69118e14dc7099001449e2e7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -25008,8 +25008,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1799 TWD</g:price>
-          <g:sale_price>1520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1440 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69118e14dc7099001449e2e7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -25026,8 +25026,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1799 TWD</g:price>
-          <g:sale_price>1610 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1530 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69118e14dc7099001449e2e7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -25044,8 +25044,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1799 TWD</g:price>
-          <g:sale_price>1520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1440 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69119029dac380000a3109d7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -25062,8 +25062,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1799 TWD</g:price>
-          <g:sale_price>1520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1440 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69119029dac380000a3109d7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -25080,8 +25080,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1799 TWD</g:price>
-          <g:sale_price>1520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1440 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69119029dac380000a3109d7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -25149,7 +25149,7 @@
           <g:availability>in stock</g:availability>
           <g:price>13990 TWD</g:price>
           <g:sale_price>13990 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>691429ec5e0adf000c462ba9</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Harman Kardon</g:brand>
@@ -25166,8 +25166,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>13990 TWD</g:price>
-          <g:sale_price>12590 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>11960 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>691429ec5e0adf000c462ba9</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Harman Kardon</g:brand>
@@ -25185,7 +25185,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2390 TWD</g:price>
           <g:sale_price>2030 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6915aa0fb414ce7a79ea01b7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -25203,7 +25203,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2390 TWD</g:price>
           <g:sale_price>2030 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6916ca05a9374e001046f5a7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -25221,7 +25221,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2390 TWD</g:price>
           <g:sale_price>2030 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6916ca05a9374e001046f5a7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -25239,7 +25239,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2390 TWD</g:price>
           <g:sale_price>2030 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6916ca05a9374e001046f5a7</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>LEXON</g:brand>
@@ -25257,7 +25257,7 @@
           <g:availability>in stock</g:availability>
           <g:price>7680 TWD</g:price>
           <g:sale_price>3640 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>691ab7074c6cec00143fd269</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Cleer</g:brand>
@@ -26020,7 +26020,7 @@
           <g:availability>in stock</g:availability>
           <g:price>3280 TWD</g:price>
           <g:sale_price>1950 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6964bc7aeef244b3fbcd52c6</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Philips</g:brand>
@@ -26555,7 +26555,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/68469ea2ae05c3000c324570/original.jpg?1749458593</g:image_link>
           <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
           <g:condition>refurbished</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>1980 TWD</g:price>
           <g:sale_price>1512 TWD</g:sale_price>
           <g:item_group_id>69a6e94fbdd658780a53c1c0</g:item_group_id>
@@ -27065,6 +27065,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>11990 TWD</g:price>
+          <g:sale_price>10990 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-24T00:00+0800/2027-01-07T00:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69bba9b9652fefac9d7e060f</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Harman Kardon</g:brand>
@@ -27114,7 +27116,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1950 TWD</g:price>
           <g:sale_price>1690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69d4a259edb96216826c0db5</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -27132,7 +27134,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1950 TWD</g:price>
           <g:sale_price>1690 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69d4a259edb96216826c0db5</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -27896,7 +27898,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2680 TWD</g:price>
           <g:sale_price>1250 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69e5c70bc54b9806d0874feb</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -27914,7 +27916,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2680 TWD</g:price>
           <g:sale_price>1480 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69e5c70bc54b9806d0874feb</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -27931,8 +27933,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2980 TWD</g:price>
-          <g:sale_price>2520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2390 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69eadfac40a97e69c20d7654</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -27949,8 +27951,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2980 TWD</g:price>
-          <g:sale_price>2520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2390 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69eadfac40a97e69c20d7654</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -27967,8 +27969,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2980 TWD</g:price>
-          <g:sale_price>2520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2390 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69eadfac40a97e69c20d7654</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -27985,8 +27987,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2980 TWD</g:price>
-          <g:sale_price>2520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2390 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69eadfac40a97e69c20d7654</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -28003,8 +28005,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2980 TWD</g:price>
-          <g:sale_price>2520 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>2390 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69eadfac40a97e69c20d7654</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -28022,7 +28024,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2980 TWD</g:price>
           <g:sale_price>2800 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>69eadfac40a97e69c20d7654</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Audio-Technica</g:brand>
@@ -28577,7 +28579,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2680 TWD</g:price>
           <g:sale_price>1250 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a06d405f82a27c643681544</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -28595,7 +28597,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2680 TWD</g:price>
           <g:sale_price>1480 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a06d405f82a27c643681544</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -28613,7 +28615,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1280 TWD</g:price>
           <g:sale_price>700 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a0ab962317c9ee810bf93df</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -28644,7 +28646,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6854d1577bee19001013f2d9/original.jpg?1750389079</g:image_link>
           <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
           <g:condition>refurbished</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>1580 TWD</g:price>
           <g:sale_price>899 TWD</g:sale_price>
           <g:item_group_id>6a0bbfd12d10ed20551af0b3</g:item_group_id>
@@ -28782,7 +28784,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
           <g:sale_price>1580 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a156a9d5a21a873334a5718</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -28800,7 +28802,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
           <g:sale_price>1340 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a156a9d5a21a873334a5718</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -28818,7 +28820,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
           <g:sale_price>1340 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a156e1fae8a491e96be9c0a</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -28836,7 +28838,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
           <g:sale_price>1580 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a156e1fae8a491e96be9c0a</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -28888,7 +28890,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
           <g:sale_price>1340 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a15710ec0ad6c4e2b09fae3</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -28906,7 +28908,7 @@
           <g:availability>in stock</g:availability>
           <g:price>2280 TWD</g:price>
           <g:sale_price>1340 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a15710ec0ad6c4e2b09fae3</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Tech21</g:brand>
@@ -29073,7 +29075,7 @@
           <g:product_type>找品牌 &gt; Cricut｜裁切機 &gt; Cricut｜裁切機/燙印機</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-22T04:05+0800</g:availability_date>
+          <g:availability_date>2027-01-23T04:04+0800</g:availability_date>
           <g:price>7980 TWD</g:price>
           <g:sale_price>5695 TWD</g:sale_price>
           <g:sale_price_effective_date>2026-12-12T00:00+0800/2026-12-26T00:00+0800</g:sale_price_effective_date>
@@ -29428,8 +29430,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2199 TWD</g:price>
-          <g:sale_price>1860 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1770 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a41ee0889b3d2a2fcdac13d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -29446,8 +29448,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2199 TWD</g:price>
-          <g:sale_price>1860 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1770 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a41ee0889b3d2a2fcdac13d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -29464,8 +29466,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2199 TWD</g:price>
-          <g:sale_price>1860 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1770 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a41ee0889b3d2a2fcdac13d</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -29482,8 +29484,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2199 TWD</g:price>
-          <g:sale_price>1860 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1770 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a4205652f18e6452e8e7a2b</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -29922,7 +29924,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
           <g:sale_price>960 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a476bcdf430929d3347b96a</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Decoded</g:brand>
@@ -29940,7 +29942,7 @@
           <g:availability>in stock</g:availability>
           <g:price>1680 TWD</g:price>
           <g:sale_price>960 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a476bcdf430929d3347b96a</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Decoded</g:brand>
@@ -30747,7 +30749,7 @@
           <g:availability>in stock</g:availability>
           <g:price>11900 TWD</g:price>
           <g:sale_price>10490 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a588984c8db599a079e34b3</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -30765,7 +30767,7 @@
           <g:availability>in stock</g:availability>
           <g:price>11900 TWD</g:price>
           <g:sale_price>10490 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a588984c8db599a079e34b3</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Marshall</g:brand>
@@ -31763,7 +31765,7 @@
           <g:availability>in stock</g:availability>
           <g:price>890 TWD</g:price>
           <g:sale_price>610 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a7af622b95fdb533a278806</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Skross</g:brand>
@@ -31779,8 +31781,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1180 TWD</g:price>
-          <g:sale_price>800 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>760 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a7af8138ddc4b50604c14be</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Skross</g:brand>
@@ -31797,7 +31799,7 @@
           <g:availability>in stock</g:availability>
           <g:price>890 TWD</g:price>
           <g:sale_price>610 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a7bdf37538d680016657314</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Skross</g:brand>
@@ -31814,7 +31816,7 @@
           <g:availability>in stock</g:availability>
           <g:price>890 TWD</g:price>
           <g:sale_price>590 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a7be11c939ec20018c898db</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Skross</g:brand>
@@ -32389,8 +32391,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>1280 TWD</g:price>
-          <g:sale_price>830 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>790 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6a96a4cc4ffa6857338cb212</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Skross</g:brand>
@@ -33146,8 +33148,8 @@
           <g:condition>new</g:condition>
           <g:availability>in stock</g:availability>
           <g:price>2199 TWD</g:price>
-          <g:sale_price>1860 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price>1770 TWD</g:sale_price>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6aa90091ce977cf8fb5d074a</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>DOSHISHA</g:brand>
@@ -33471,7 +33473,7 @@
           <g:availability>in stock</g:availability>
           <g:price>890 TWD</g:price>
           <g:sale_price>610 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6ac4ba91c119a65ec5456cad</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>Skross</g:brand>
@@ -33538,7 +33540,7 @@
           <g:availability>in stock</g:availability>
           <g:price>980 TWD</g:price>
           <g:sale_price>630 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6acd981574dec5000ecb00b2</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>iClever</g:brand>
@@ -33556,7 +33558,7 @@
           <g:availability>in stock</g:availability>
           <g:price>980 TWD</g:price>
           <g:sale_price>630 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6acd981574dec5000ecb00b2</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>iClever</g:brand>
@@ -33574,7 +33576,7 @@
           <g:availability>in stock</g:availability>
           <g:price>980 TWD</g:price>
           <g:sale_price>630 TWD</g:sale_price>
-          <g:sale_price_effective_date>2026-12-22T22:00+0800/2026-12-23T07:00+0800</g:sale_price_effective_date>
+          <g:sale_price_effective_date>2026-12-23T22:00+0800/2026-12-24T07:00+0800</g:sale_price_effective_date>
           <g:item_group_id>6acd981574dec5000ecb00b2</g:item_group_id>
           <g:identifier_exists>false</g:identifier_exists>
           <g:brand>iClever</g:brand>
@@ -34214,7 +34216,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6a8bb5ad62e456a2220219c3/original.jpg?1787540909=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 手作系列</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>out of stock</g:availability>
+          <g:availability>in stock</g:availability>
           <g:price>4680 TWD</g:price>
           <g:sale_price>2879 TWD</g:sale_price>
           <g:item_group_id>6ae2b7cc590af1607b9e0960</g:item_group_id>
@@ -34626,7 +34628,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6a82c6a2be2f3be2810681f4/original.jpg?1786955426=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>out of stock</g:availability>
+          <g:availability>in stock</g:availability>
           <g:price>2880 TWD</g:price>
           <g:sale_price>1664 TWD</g:sale_price>
           <g:item_group_id>6af294f026032b8c444df500</g:item_group_id>
@@ -35098,7 +35100,7 @@
           <g:product_type>找功能 / 按預算 &gt; 價格選選 &gt; $2000 ~ $2999</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-22T04:05+0800</g:availability_date>
+          <g:availability_date>2027-01-23T04:04+0800</g:availability_date>
           <g:price>3280 TWD</g:price>
           <g:sale_price>2399 TWD</g:sale_price>
           <g:item_group_id>6af6da2cad4012f104d0d319</g:item_group_id>
@@ -35116,7 +35118,7 @@
           <g:product_type>找功能 / 按預算 &gt; 價格選選 &gt; $2000 ~ $2999</g:product_type>
           <g:condition>new</g:condition>
           <g:availability>preorder</g:availability>
-          <g:availability_date>2027-01-22T04:05+0800</g:availability_date>
+          <g:availability_date>2027-01-23T04:04+0800</g:availability_date>
           <g:price>3280 TWD</g:price>
           <g:sale_price>2399 TWD</g:sale_price>
           <g:item_group_id>6af6da2cad4012f104d0d319</g:item_group_id>
@@ -35567,7 +35569,7 @@
           <g:image_link>https://img.shoplineapp.com/media/image_clips/6854d1577bee19001013f2d9/original.jpg?1750389079</g:image_link>
           <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
           <g:condition>used</g:condition>
-          <g:availability>in stock</g:availability>
+          <g:availability>out of stock</g:availability>
           <g:price>1580 TWD</g:price>
           <g:sale_price>799 TWD</g:sale_price>
           <g:item_group_id>6afd62fbb5e09e00293ceffb</g:item_group_id>
@@ -37012,4 +37014,394 @@
           <g:brand>Ohuhu</g:brand>
           <g:age_group>adult</g:age_group>
           <g:gender>unisex</g:gender>
-        <g:custom_label_0>marker</g:custom_label_0><g:custom_label_1></g:custom_label_1></item>    </channel></rss>
+        <g:custom_label_0>marker</g:custom_label_0><g:custom_label_1></g:custom_label_1></item>        <item>
+          <g:id>6b2b35e8537129375d3e3a96:6b2b35e824a74000085dacd7</g:id>
+          <g:title>【福利品】JLab Go Sport ANC 運動降噪真無線藍牙耳機</g:title>
+          <g:description>搭載 ANC 主動降噪與 Be Aware 環境音模式，四麥降噪讓通話更清晰。柔軟耳掛設計穩固舒適，支援雙裝置連線、空間音效及 JLab App 個人化設定。超過 35 小時續航、快速充電與 IP55 防塵防水，跑步、騎車、健身都能盡情享受音樂！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b35e8537129375d3e3a96?variation=6b2b35e824a74000085dacd7</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6af2bb2da009e9c0fcf62dd2/original.jpg?1794292525=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1104 TWD</g:sale_price>
+          <g:item_group_id>6b2b35e8537129375d3e3a96</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>午夜黑</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b35e8537129375d3e3a96:6b2b35e824a74000085dacd8</g:id>
+          <g:title>【福利品】JLab Go Sport ANC 運動降噪真無線藍牙耳機</g:title>
+          <g:description>搭載 ANC 主動降噪與 Be Aware 環境音模式，四麥降噪讓通話更清晰。柔軟耳掛設計穩固舒適，支援雙裝置連線、空間音效及 JLab App 個人化設定。超過 35 小時續航、快速充電與 IP55 防塵防水，跑步、騎車、健身都能盡情享受音樂！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b35e8537129375d3e3a96?variation=6b2b35e824a74000085dacd8</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6af2bb2f833d382f372f40e4/original.jpg?1794292526=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1104 TWD</g:sale_price>
+          <g:item_group_id>6b2b35e8537129375d3e3a96</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>丁香紫</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b35e8537129375d3e3a96:6b2b35e824a74000085dacd9</g:id>
+          <g:title>【福利品】JLab Go Sport ANC 運動降噪真無線藍牙耳機</g:title>
+          <g:description>搭載 ANC 主動降噪與 Be Aware 環境音模式，四麥降噪讓通話更清晰。柔軟耳掛設計穩固舒適，支援雙裝置連線、空間音效及 JLab App 個人化設定。超過 35 小時續航、快速充電與 IP55 防塵防水，跑步、騎車、健身都能盡情享受音樂！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b35e8537129375d3e3a96?variation=6b2b35e824a74000085dacd9</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6af2bb312081d1742413cd64/original.jpg?1794292528=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1104 TWD</g:sale_price>
+          <g:item_group_id>6b2b35e8537129375d3e3a96</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>鼠尾草綠</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b361945f9819cb5315b29:6b2b3619a2b7590008cbd0be</g:id>
+          <g:title>【盒損品】JLab Go Sport ANC 運動降噪真無線藍牙耳機</g:title>
+          <g:description>搭載 ANC 主動降噪與 Be Aware 環境音模式，四麥降噪讓通話更清晰。柔軟耳掛設計穩固舒適，支援雙裝置連線、空間音效及 JLab App 個人化設定。超過 35 小時續航、快速充電與 IP55 防塵防水，跑步、騎車、健身都能盡情享受音樂！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b361945f9819cb5315b29?variation=6b2b3619a2b7590008cbd0be</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6af2bb2da009e9c0fcf62dd2/original.jpg?1794292525=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1242 TWD</g:sale_price>
+          <g:item_group_id>6b2b361945f9819cb5315b29</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>午夜黑</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b361945f9819cb5315b29:6b2b3619a2b7590008cbd0bf</g:id>
+          <g:title>【盒損品】JLab Go Sport ANC 運動降噪真無線藍牙耳機</g:title>
+          <g:description>搭載 ANC 主動降噪與 Be Aware 環境音模式，四麥降噪讓通話更清晰。柔軟耳掛設計穩固舒適，支援雙裝置連線、空間音效及 JLab App 個人化設定。超過 35 小時續航、快速充電與 IP55 防塵防水，跑步、騎車、健身都能盡情享受音樂！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b361945f9819cb5315b29?variation=6b2b3619a2b7590008cbd0bf</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6af2bb2f833d382f372f40e4/original.jpg?1794292526=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1242 TWD</g:sale_price>
+          <g:item_group_id>6b2b361945f9819cb5315b29</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>丁香紫</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b361945f9819cb5315b29:6b2b3619a2b7590008cbd0c0</g:id>
+          <g:title>【盒損品】JLab Go Sport ANC 運動降噪真無線藍牙耳機</g:title>
+          <g:description>搭載 ANC 主動降噪與 Be Aware 環境音模式，四麥降噪讓通話更清晰。柔軟耳掛設計穩固舒適，支援雙裝置連線、空間音效及 JLab App 個人化設定。超過 35 小時續航、快速充電與 IP55 防塵防水，跑步、騎車、健身都能盡情享受音樂！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b361945f9819cb5315b29?variation=6b2b3619a2b7590008cbd0c0</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6af2bb312081d1742413cd64/original.jpg?1794292528=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1242 TWD</g:sale_price>
+          <g:item_group_id>6b2b361945f9819cb5315b29</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>鼠尾草綠</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b3644f5c2e04569221860:6b2b364433a8d5000b2afb75</g:id>
+          <g:title>【福利品】JLab JBuds Mini ANC 降噪真無線藍牙耳機</g:title>
+          <g:description>小耳機也能有大享受！JLab 超迷你 ANC 降噪藍牙耳機，集結主動降噪、空間音訊、Apple Find My 尋找功能與 25 小時超長續航！輕巧好攜帶，支援雙裝置連線及 IP55 防塵防水，通勤、工作、運動都適合，立即入手！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b3644f5c2e04569221860?variation=6b2b364433a8d5000b2afb75</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9f0daa5ad9000e27e93a/original.jpg?1793761037=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1184 TWD</g:sale_price>
+          <g:item_group_id>6b2b3644f5c2e04569221860</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>磨砂石墨黑</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b3644f5c2e04569221860:6b2b364433a8d5000b2afb76</g:id>
+          <g:title>【福利品】JLab JBuds Mini ANC 降噪真無線藍牙耳機</g:title>
+          <g:description>小耳機也能有大享受！JLab 超迷你 ANC 降噪藍牙耳機，集結主動降噪、空間音訊、Apple Find My 尋找功能與 25 小時超長續航！輕巧好攜帶，支援雙裝置連線及 IP55 防塵防水，通勤、工作、運動都適合，立即入手！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b3644f5c2e04569221860?variation=6b2b364433a8d5000b2afb76</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9f0dc79272b7dc392b14/original.jpg?1793761037=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1184 TWD</g:sale_price>
+          <g:item_group_id>6b2b3644f5c2e04569221860</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>磨砂莓果紅</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b3644f5c2e04569221860:6b2b364433a8d5000b2afb77</g:id>
+          <g:title>【福利品】JLab JBuds Mini ANC 降噪真無線藍牙耳機</g:title>
+          <g:description>小耳機也能有大享受！JLab 超迷你 ANC 降噪藍牙耳機，集結主動降噪、空間音訊、Apple Find My 尋找功能與 25 小時超長續航！輕巧好攜帶，支援雙裝置連線及 IP55 防塵防水，通勤、工作、運動都適合，立即入手！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b3644f5c2e04569221860?variation=6b2b364433a8d5000b2afb77</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9f0d9febd8340ecad416/original.jpg?1793761037=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1184 TWD</g:sale_price>
+          <g:item_group_id>6b2b3644f5c2e04569221860</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>磨砂湖水藍</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36542ba5dea5d2a94e64:6b2b36542096b500092a93ba</g:id>
+          <g:title>【盒損品】JLab JBuds Mini ANC 降噪真無線藍牙耳機</g:title>
+          <g:description>小耳機也能有大享受！JLab 超迷你 ANC 降噪藍牙耳機，集結主動降噪、空間音訊、Apple Find My 尋找功能與 25 小時超長續航！輕巧好攜帶，支援雙裝置連線及 IP55 防塵防水，通勤、工作、運動都適合，立即入手！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36542ba5dea5d2a94e64?variation=6b2b36542096b500092a93ba</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9f0daa5ad9000e27e93a/original.jpg?1793761037=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1332 TWD</g:sale_price>
+          <g:item_group_id>6b2b36542ba5dea5d2a94e64</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>磨砂石墨黑</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36542ba5dea5d2a94e64:6b2b36542096b500092a93bb</g:id>
+          <g:title>【盒損品】JLab JBuds Mini ANC 降噪真無線藍牙耳機</g:title>
+          <g:description>小耳機也能有大享受！JLab 超迷你 ANC 降噪藍牙耳機，集結主動降噪、空間音訊、Apple Find My 尋找功能與 25 小時超長續航！輕巧好攜帶，支援雙裝置連線及 IP55 防塵防水，通勤、工作、運動都適合，立即入手！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36542ba5dea5d2a94e64?variation=6b2b36542096b500092a93bb</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9f0dc79272b7dc392b14/original.jpg?1793761037=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1332 TWD</g:sale_price>
+          <g:item_group_id>6b2b36542ba5dea5d2a94e64</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>磨砂莓果紅</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36542ba5dea5d2a94e64:6b2b36542096b500092a93bc</g:id>
+          <g:title>【盒損品】JLab JBuds Mini ANC 降噪真無線藍牙耳機</g:title>
+          <g:description>小耳機也能有大享受！JLab 超迷你 ANC 降噪藍牙耳機，集結主動降噪、空間音訊、Apple Find My 尋找功能與 25 小時超長續航！輕巧好攜帶，支援雙裝置連線及 IP55 防塵防水，通勤、工作、運動都適合，立即入手！</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36542ba5dea5d2a94e64?variation=6b2b36542096b500092a93bc</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6aea9f0d9febd8340ecad416/original.jpg?1793761037=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>1980 TWD</g:price>
+          <g:sale_price>1332 TWD</g:sale_price>
+          <g:item_group_id>6b2b36542ba5dea5d2a94e64</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>磨砂湖水藍</g:color>
+        <g:custom_label_0>tws</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b369425c43ca8b4933690:6b2b3694a3b99a000ca1bbff</g:id>
+          <g:title>【福利品】Cleer ARC 6 開放式 AI 真無線藍牙耳機 運動版</g:title>
+          <g:description>旗艦級智慧運動耳機，搭載 AI 智慧助理「聽道」、20+ 種語言即時翻譯、aptX Lossless 與 LDAC 高解析音訊，支援杜比音效、頭部追蹤及 THX 認證，更具備 AI 通話降噪、RGB 燈效、IPX7 防水、45 小時長續航與快速充電，結合舒適仿生耳掛設計，運動、旅行與日常聆聽皆能享受沉浸音質與智慧操控。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b369425c43ca8b4933690?variation=6b2b3694a3b99a000ca1bbff</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6ab3945d0c7bb705fc8f9ba2/original.jpg?1790153821=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>7780 TWD</g:price>
+          <g:sale_price>5184 TWD</g:sale_price>
+          <g:item_group_id>6b2b369425c43ca8b4933690</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>Cleer</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>黑色</g:color>
+        <g:custom_label_0>open</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36a453780c466aad3081:6b2b36a3a3b99a0008a1bc06</g:id>
+          <g:title>【盒損品】Cleer ARC 6 開放式 AI 真無線藍牙耳機 運動版</g:title>
+          <g:description>旗艦級智慧運動耳機，搭載 AI 智慧助理「聽道」、20+ 種語言即時翻譯、aptX Lossless 與 LDAC 高解析音訊，支援杜比音效、頭部追蹤及 THX 認證，更具備 AI 通話降噪、RGB 燈效、IPX7 防水、45 小時長續航與快速充電，結合舒適仿生耳掛設計，運動、旅行與日常聆聽皆能享受沉浸音質與智慧操控。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36a453780c466aad3081?variation=6b2b36a3a3b99a0008a1bc06</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6ab3945d0c7bb705fc8f9ba2/original.jpg?1790153821=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>7780 TWD</g:price>
+          <g:sale_price>5832 TWD</g:sale_price>
+          <g:item_group_id>6b2b36a453780c466aad3081</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>Cleer</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>黑色</g:color>
+        <g:custom_label_0>open</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36c3f3eb768e7c553dec:6b2b36c3a2b759000fcbd0cc</g:id>
+          <g:title>【福利品】myFirst Fone S4 4G 智慧兒童手錶</g:title>
+          <g:description>Fone S4 4G 智慧兒童手錶支援雙頻精準定位、4G 視訊語音、SOS 求救、自動接通，搭配 500萬像素HDR 相機、心率監測、IPX8 防水及全球 eSIM 漫遊，讓家長隨時掌握孩子安全。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36c3f3eb768e7c553dec?variation=6b2b36c3a2b759000fcbd0cc</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6a68157454c6cbc59c331319/original.jpg?1785206131=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 兒童專區</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>7980 TWD</g:price>
+          <g:sale_price>5024 TWD</g:sale_price>
+          <g:item_group_id>6b2b36c3f3eb768e7c553dec</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>myFirst</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>棉花糖</g:color>
+        <g:custom_label_0>kids_watch</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36c3f3eb768e7c553dec:6b2b36c3a2b759000fcbd0cd</g:id>
+          <g:title>【福利品】myFirst Fone S4 4G 智慧兒童手錶</g:title>
+          <g:description>Fone S4 4G 智慧兒童手錶支援雙頻精準定位、4G 視訊語音、SOS 求救、自動接通，搭配 500萬像素HDR 相機、心率監測、IPX8 防水及全球 eSIM 漫遊，讓家長隨時掌握孩子安全。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36c3f3eb768e7c553dec?variation=6b2b36c3a2b759000fcbd0cd</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6a68157454c6cbc59c331319/original.jpg?1785206131=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 兒童專區</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>out of stock</g:availability>
+          <g:price>7980 TWD</g:price>
+          <g:sale_price>5024 TWD</g:sale_price>
+          <g:item_group_id>6b2b36c3f3eb768e7c553dec</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>myFirst</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>太空藍</g:color>
+        <g:custom_label_0>kids_watch</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36d32ba5de98eaa95300:6b2b36d333a8d5000b2afb7b</g:id>
+          <g:title>【盒損品】myFirst Fone S4 4G 智慧兒童手錶</g:title>
+          <g:description>Fone S4 4G 智慧兒童手錶支援雙頻精準定位、4G 視訊語音、SOS 求救、自動接通，搭配 500萬像素HDR 相機、心率監測、IPX8 防水及全球 eSIM 漫遊，讓家長隨時掌握孩子安全。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36d32ba5de98eaa95300?variation=6b2b36d333a8d5000b2afb7b</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6a68157454c6cbc59c331319/original.jpg?1785206131=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 兒童專區</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>7980 TWD</g:price>
+          <g:sale_price>5652 TWD</g:sale_price>
+          <g:item_group_id>6b2b36d32ba5de98eaa95300</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>myFirst</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>棉花糖</g:color>
+        <g:custom_label_0>kids_watch</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36d32ba5de98eaa95300:6b2b36d333a8d5000b2afb7c</g:id>
+          <g:title>【盒損品】myFirst Fone S4 4G 智慧兒童手錶</g:title>
+          <g:description>Fone S4 4G 智慧兒童手錶支援雙頻精準定位、4G 視訊語音、SOS 求救、自動接通，搭配 500萬像素HDR 相機、心率監測、IPX8 防水及全球 eSIM 漫遊，讓家長隨時掌握孩子安全。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36d32ba5de98eaa95300?variation=6b2b36d333a8d5000b2afb7c</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6a68157454c6cbc59c331319/original.jpg?1785206131=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 兒童專區</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>out of stock</g:availability>
+          <g:price>7980 TWD</g:price>
+          <g:sale_price>5652 TWD</g:sale_price>
+          <g:item_group_id>6b2b36d32ba5de98eaa95300</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>myFirst</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>太空藍</g:color>
+        <g:custom_label_0>kids_watch</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36f753712921bd3e41d4:6b2b36f7879ab4000f2cb0b0</g:id>
+          <g:title>【福利品】myFirst Insta Lux 數位拍立得相機(手機相印機)</g:title>
+          <g:description>myFirst 兒童拍立得相機，搭載500萬畫素前後雙鏡頭、2.8吋IPS螢幕及專業熱昇華列印技術，照片防水、防指紋、不易褪色。支援拍照預覽、趣味濾鏡及手機照片無線列印，輕鬆記錄生活中的珍貴回憶。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36f753712921bd3e41d4?variation=6b2b36f7879ab4000f2cb0b0</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6acdd87e5cf8392cb2cec5d0/original.jpg?1791875198=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 兒童專區</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>5780 TWD</g:price>
+          <g:sale_price>3839 TWD</g:sale_price>
+          <g:item_group_id>6b2b36f753712921bd3e41d4</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>myFirst</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>灰色</g:color>
+        <g:custom_label_0>kids_cam</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b36f753712921bd3e41d4:6b2b36f7879ab4000f2cb0b1</g:id>
+          <g:title>【福利品】myFirst Insta Lux 數位拍立得相機(手機相印機)</g:title>
+          <g:description>myFirst 兒童拍立得相機，搭載500萬畫素前後雙鏡頭、2.8吋IPS螢幕及專業熱昇華列印技術，照片防水、防指紋、不易褪色。支援拍照預覽、趣味濾鏡及手機照片無線列印，輕鬆記錄生活中的珍貴回憶。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b36f753712921bd3e41d4?variation=6b2b36f7879ab4000f2cb0b1</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6acdd87e5cf8392cb2cec5d0/original.jpg?1791875198=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 福利品 &gt; 兒童專區</g:product_type>
+          <g:condition>used</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>5780 TWD</g:price>
+          <g:sale_price>3839 TWD</g:sale_price>
+          <g:item_group_id>6b2b36f753712921bd3e41d4</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>myFirst</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>棉花糖色</g:color>
+        <g:custom_label_0>kids_cam</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b3707e0d46f0c400c073f:6b2b3707eaaf01002378f0f8</g:id>
+          <g:title>【盒損品】myFirst Insta Lux 數位拍立得相機(手機相印機)</g:title>
+          <g:description>myFirst 兒童拍立得相機，搭載500萬畫素前後雙鏡頭、2.8吋IPS螢幕及專業熱昇華列印技術，照片防水、防指紋、不易褪色。支援拍照預覽、趣味濾鏡及手機照片無線列印，輕鬆記錄生活中的珍貴回憶。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b3707e0d46f0c400c073f?variation=6b2b3707eaaf01002378f0f8</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6acdd87e5cf8392cb2cec5d0/original.jpg?1791875198=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 兒童專區</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>5780 TWD</g:price>
+          <g:sale_price>4319 TWD</g:sale_price>
+          <g:item_group_id>6b2b3707e0d46f0c400c073f</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>myFirst</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>灰色</g:color>
+        <g:custom_label_0>kids_cam</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b3707e0d46f0c400c073f:6b2b3707eaaf01002378f0f9</g:id>
+          <g:title>【盒損品】myFirst Insta Lux 數位拍立得相機(手機相印機)</g:title>
+          <g:description>myFirst 兒童拍立得相機，搭載500萬畫素前後雙鏡頭、2.8吋IPS螢幕及專業熱昇華列印技術，照片防水、防指紋、不易褪色。支援拍照預覽、趣味濾鏡及手機照片無線列印，輕鬆記錄生活中的珍貴回憶。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b3707e0d46f0c400c073f?variation=6b2b3707eaaf01002378f0f9</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6acdd87e5cf8392cb2cec5d0/original.jpg?1791875198=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 兒童專區</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>5780 TWD</g:price>
+          <g:sale_price>4319 TWD</g:sale_price>
+          <g:item_group_id>6b2b3707e0d46f0c400c073f</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>myFirst</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+          <g:color>棉花糖色</g:color>
+        <g:custom_label_0>kids_cam</g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>        <item>
+          <g:id>6b2b37172eb90f8b6d865129</g:id>
+          <g:title>【盒損品】JLab Nightfall 無線電競耳機</g:title>
+          <g:description>JLab Nightfall 無線電競耳機搭載 50mm 動圈單體，支援 Bluetooth 與 USB-C Dongle 雙無線連線，提供最長 70 小時續航、翻轉靜音指向性麥克風與 Cloud Foam 舒適耳墊，適用 PC、PlayStation 與 Nintendo Switch。</g:description>
+          <g:link>https://store.igogosport.com/products/6b2b37172eb90f8b6d865129</g:link>
+          <g:image_link>https://img.shoplineapp.com/media/image_clips/6a82c6a2be2f3be2810681f4/original.jpg?1786955426=&amp;owner_id=6311d562c6ae0d00dcf3b07a</g:image_link>
+          <g:product_type>省錢專區 &gt; 盒損品 &gt; 藍牙耳機</g:product_type>
+          <g:condition>refurbished</g:condition>
+          <g:availability>in stock</g:availability>
+          <g:price>2880 TWD</g:price>
+          <g:sale_price>1872 TWD</g:sale_price>
+          <g:item_group_id>6b2b37172eb90f8b6d865129</g:item_group_id>
+          <g:identifier_exists>false</g:identifier_exists>
+          <g:brand>JLab</g:brand>
+          <g:age_group>adult</g:age_group>
+          <g:gender>unisex</g:gender>
+        <g:custom_label_0></g:custom_label_0><g:custom_label_1>outlet</g:custom_label_1></item>    </channel></rss>
