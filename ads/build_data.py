@@ -354,16 +354,15 @@ for it in sorted(prod.values(), key=lambda x: -x["w30"][0]):
     prod_list.append(it)
 
 # ---------- 實際營收（BigQuery）----------
-store = {r[0]: list(r[1:]) for r in old.get("store", [])}
+store = {}
+for r in old.get("store", []):          # 舊格式 [日期, 官網營收, 官網毛利, 蝦皮營收, 蝦皮毛利] 只留營收
+    store[r[0]] = [r[1], r[3]] if len(r) == 5 else [r[1], r[2]]
 fn = os.path.join(RAW, "store_bq.json")
 if os.path.exists(fn):
     for d, k, rev, gp in load(fn)["rows"]:
-        a = store.setdefault(d, [0, 0, 0, 0])
-        if k == "web":
-            a[0], a[1] = rev, gp
-        else:
-            a[2], a[3] = rev, gp
-store_out = [[d, *v] for d, v in sorted(store.items())]      # [日期, 官網營收, 官網毛利, 蝦皮營收, 蝦皮毛利]
+        store.setdefault(d, [0, 0])[0 if k == "web" else 1] = rev
+# 這個檔會放上公開網址：只留算整體 ROAS 需要的營收，毛利不輸出
+store_out = [[d, *v] for d, v in sorted(store.items())]      # [日期, 官網營收, 蝦皮營收]
 
 # ---------- GA4 ----------
 GA_GROUP = {"Paid Social": "付費社群（Meta、TikTok）", "Cross-network": "Google PMax", "Paid Search": "Google 搜尋",

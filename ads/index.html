@@ -134,13 +134,10 @@ a{color:var(--s1)}
   <div class="hint">單擊＝單選（再點同一顆取消）；按住 <b style="color:var(--ink-2)">Ctrl</b> 點擊＝複選。「近 N 天」從資料最後一天往回算。</div>
 
   <div class="card" id="cTruth" style="margin-top:16px">
-    <h2>對答案：實際收到的錢</h2>
+    <h2>對答案：用實際營收算的 ROAS</h2>
     <div class="note" id="truthNote"></div>
-    <div class="sec">官網（廣告費＝Google＋Meta＋TikTok）</div>
-    <div class="kpis" id="truthWeb"></div>
+    <div class="kpis" id="truthKpis"></div>
     <div class="say" id="truthSay"></div>
-    <div class="sec">蝦皮（廣告費＝蝦皮廣告）</div>
-    <div class="kpis" id="truthShopee"></div>
     <div class="sec" id="truthChartTitle">官網 ROAS：實際對平台自報</div>
     <div id="truthChart"></div>
   </div>
@@ -253,7 +250,7 @@ fetch("data/ads.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d
   const ci=d.creatives.items;
   CR=d.creatives.rows.map(r=>({d:r[0],c:ci[r[1]],sp:r[2],im:r[3],ck:r[4],cv:r[5],val:r[6],atc:r[7],ic:r[8]}));
   MIND=R.reduce((m,r)=>r.d<m?r.d:m,"9999");MAXD=R.reduce((m,r)=>r.d>m?r.d:m,"");
-  d.store.forEach(r=>{SD[r[0]]={wr:r[1],wg:r[2],sr:r[3],sg:r[4]};if(r[0]>STORE_MAX)STORE_MAX=r[0];});
+  d.store.forEach(r=>{SD[r[0]]={wr:r[1],sr:r[2]};if(r[0]>STORE_MAX)STORE_MAX=r[0];});
   R.forEach(r=>{if(r.c.p==="shopee")return;const a=WS[r.d]??={sp:0,val:0};a.sp+=r.sp;a.val+=r.val;});
   const bs={};R.forEach(r=>bs[r.c.brand]=(bs[r.c.brand]||0)+r.sp);
   BRANDS=Object.entries(bs).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
@@ -261,7 +258,7 @@ fetch("data/ads.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d
   setRange("30");
   renderSources();
   $("foot").innerHTML=
-    `實際營收：ERP 銷貨（BigQuery），含稅；毛利＝含稅營收−商品成本，跟損益兩平基準表同一個算法。ERP 以出貨日入帳，週末的單算在週一，所以單日數字會跳，看 7 天以上才準。蝦皮的毛利沒有扣平台手續費與活動費。<br>`+
+    `整體 ROAS：ERP 實際銷貨營收（含稅）÷廣告費。ERP 以出貨日入帳，週末的單算在週一，所以要看 7 天以上才準。蝦皮的整體 ROAS 沒有扣平台手續費與活動費，不能跟官網直接比。<br>`+
     `平台自報：沒有跨平台去重，同一張訂單可能被兩個平台各算一次。Google＝全部轉換價值；Meta＝購買轉換金額；蝦皮＝全店廣告、點廣告後 7 天內買店內任何商品都算；`+
     `TikTok 帳戶以美元計價，這裡用 1 美元＝${d.usd_twd} 元換算。<br>`+
     `損益兩平：品牌有基準的用品牌值（出處：品牌 break-even 基準表，官網通路），多品牌活動用帳戶整體 ${d.account_be}，蝦皮 igogosport 店用 5.2；`+
@@ -371,43 +368,33 @@ function render(){
   renderTable(cur);
 }
 
-/* ---------- 對答案：實際營收 ---------- */
+/* ---------- 對答案：用實際營收算（只顯示比例，不顯示營收與毛利金額） ---------- */
 function truthSum(from,to){
-  const o={wr:0,wg:0,sr:0,sg:0,wsp:0,wval:0,ssp:0,sval:0,gaPaid:0,gaAll:0};
-  for(let d=from;d<=to;d=addDays(d,1)){const s=SD[d];if(s){o.wr+=s.wr;o.wg+=s.wg;o.sr+=s.sr;o.sg+=s.sg;}}
-  R.forEach(r=>{if(r.d<from||r.d>to)return;if(r.c.p==="shopee"){o.ssp+=r.sp;o.sval+=r.val;}else{o.wsp+=r.sp;o.wval+=r.val;}});
-  D.ga4.nvr.forEach(r=>{if(r[0]<from||r[0]>to)return;o.gaAll+=r[5];if(r[2]!=="非付費")o.gaPaid+=r[5];});
+  const o={wr:0,sr:0,wsp:0,wval:0,ssp:0,gaPaid:0};
+  for(let d=from;d<=to;d=addDays(d,1)){const s=SD[d];if(s){o.wr+=s.wr;o.sr+=s.sr;}}
+  R.forEach(r=>{if(r.d<from||r.d>to)return;if(r.c.p==="shopee")o.ssp+=r.sp;else{o.wsp+=r.sp;o.wval+=r.val;}});
+  D.ga4.nvr.forEach(r=>{if(r[0]<from||r[0]>to)return;if(r[2]!=="非付費")o.gaPaid+=r[5];});
   return o;
 }
 function renderTruth(days,pr){
   const to=S.to>STORE_MAX?STORE_MAX:S.to;
-  if(!STORE_MAX||S.from>to){$("truthWeb").innerHTML=$("truthShopee").innerHTML=$("truthSay").innerHTML=$("truthChart").innerHTML="";
+  if(!STORE_MAX||S.from>to){$("truthKpis").innerHTML=$("truthSay").innerHTML=$("truthChart").innerHTML="";
     $("truthNote").textContent="這段期間沒有實際營收資料。";return;}
   const a=truthSum(S.from,to),b=pr?truthSum(pr.from,pr.to):null;
-  const dl=(x,y)=>b&&y>0?`較前期 ${(x-y)/y>=0?"+":""}${((x-y)/y*100).toFixed(0)}%`:"";
-  const dr=y=>b&&isFinite(y)?`前期 ${f2(y)}`:"";
-  const wro=a.wsp>0?a.wr/a.wsp:NaN,wbe=a.wg>0?a.wr/a.wg:NaN,wnet=a.wg-a.wsp;
-  $("truthNote").textContent=`這一區只跟著「期間」變，不受平台、品牌、目的篩選影響。${md(S.from)}～${md(to)}`+(to<S.to?`（實際營收只到 ${md(to)}）`:"")+
-    `。營收來源是 ERP 銷貨，不是廣告平台。`;
-  $("truthWeb").innerHTML=[
-    ["官網實際營收",fmt(a.wr),dl(a.wr,b&&b.wr)],
-    ["廣告費",fmt(a.wsp),`占營收 ${pc(a.wsp,a.wr)}`+(b?`　前期 ${pc(b.wsp,b.wr)}`:"")],
-    ["整體 ROAS",f2(wro),[dr(b&&b.wsp>0?b.wr/b.wsp:NaN),isFinite(wbe)?`實際兩平 ${f2(wbe)}`:""].filter(Boolean).join("　")],
-    ["毛利",fmt(a.wg),`毛利率 ${pc(a.wg,a.wr)}`],
-    ["廣告後毛利",fmt(wnet),b?`前期 ${fmt(b.wg-b.wsp)}`:"毛利−廣告費"],
+  const ro=(rev,sp)=>sp>0?rev/sp:NaN,be=D.account_be;
+  const prev=v=>b&&isFinite(v)?`前期 ${f2(v)}　`:"";
+  $("truthNote").textContent=`整體 ROAS＝ERP 實際銷貨營收÷廣告費，不是廣告平台自己報的數字。官網的廣告費＝Google＋Meta＋TikTok，蝦皮＝蝦皮廣告。`+
+    `這一區只跟著「期間」變，不受平台、品牌、目的篩選影響。${md(S.from)}～${md(to)}`+(to<S.to?`（實際營收只到 ${md(to)}）`:"")+`。`;
+  $("truthKpis").innerHTML=[
+    ["官網整體 ROAS",f2(ro(a.wr,a.wsp)),prev(b?ro(b.wr,b.wsp):NaN)+`損益兩平 ${f2(be)}`],
+    ["官網廣告費占營收",pc(a.wsp,a.wr),b?`前期 ${pc(b.wsp,b.wr)}`:""],
+    ["蝦皮整體 ROAS",f2(ro(a.sr,a.ssp)),prev(b?ro(b.sr,b.ssp):NaN)+"未扣平台費用"],
+    ["蝦皮廣告費占營收",pc(a.ssp,a.sr),b?`前期 ${pc(b.ssp,b.sr)}`:""],
   ].map(kpiHtml).join("");
   const share=a.wr>0?a.wval/a.wr:0;
-  $("truthSay").innerHTML=`平台自報營收（Google＋Meta＋TikTok）合計 <b>${fmt(a.wval)}</b>，是官網實際營收的 <b>${pc(a.wval,a.wr,0)}</b>`+
-    (share>=1?`——三個平台各自認領的業績加起來，比官網實際賣的還多，代表有重複計算。`:share>=0.8?`——三個平台加起來幾乎把整個官網的業績都算成自己的。`:`。`)+
-    `GA4 用最後點擊算，付費管道只認 <b>${fmt(a.gaPaid)}</b>（實際營收的 ${pc(a.gaPaid,a.wr,0)}）。廣告真正帶來的落在這兩個數字之間。`;
-  const sro=a.ssp>0?a.sr/a.ssp:NaN,snet=a.sg-a.ssp;
-  $("truthShopee").innerHTML=[
-    ["蝦皮實際營收",fmt(a.sr),dl(a.sr,b&&b.sr)],
-    ["廣告費",fmt(a.ssp),`占營收 ${pc(a.ssp,a.sr)}`+(b?`　前期 ${pc(b.ssp,b.sr)}`:"")],
-    ["整體 ROAS",f2(sro),dr(b&&b.ssp>0?b.sr/b.ssp:NaN)],
-    ["毛利",fmt(a.sg),`毛利率 ${pc(a.sg,a.sr)}`],
-    ["廣告後毛利",fmt(snet),"未扣蝦皮平台費用"],
-  ].map(kpiHtml).join("");
+  $("truthSay").innerHTML=`Google、Meta、TikTok 三個平台自報的營收加起來，是官網實際營收的 <b>${pc(a.wval,a.wr,0)}</b>`+
+    (share>=1?`——各自認領的業績合計比官網實際賣的還多，代表有重複計算。`:share>=0.8?`——幾乎把整個官網的業績都算成自己的。`:`。`)+
+    `GA4 用最後點擊算，付費管道只認實際營收的 <b>${pc(a.gaPaid,a.wr,0)}</b>。廣告真正帶來的落在這兩個比例之間。`;
   // 趨勢：官網實際 ROAS 對平台自報
   const bk=buckets(S.from,to),roll=bk.grain==="day";
   const win=(f,from,to2)=>{let n=0,sp=0;for(let d=from;d<=to2;d=addDays(d,1)){n+=f(d);sp+=(WS[d]||{}).sp||0;}return sp>0?n/sp:NaN;};
@@ -416,7 +403,7 @@ function renderTruth(days,pr){
     {name:"實際",color:"var(--ink)",pts:bk.map(x=>win(d=>(SD[d]||{}).wr||0,...rng(x)))},
     {name:"平台自報",color:"var(--muted)",pts:bk.map(x=>win(d=>(WS[d]||{}).val||0,...rng(x)))}];
   $("truthChartTitle").textContent=`官網 ROAS：實際對平台自報（${roll?"7 日滾動":"每週"}）`;
-  lineChart($("truthChart"),bk,series,{be:wbe,beLabel:"實際兩平",roll,H:210});
+  lineChart($("truthChart"),bk,series,{be,beLabel:"損益兩平",roll,H:210});
 }
 
 /* ---------- 時間格 ---------- */
