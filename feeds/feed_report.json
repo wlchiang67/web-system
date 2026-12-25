@@ -1,10 +1,10 @@
 {
  "label0": {
-  "marker": 80,
+  "marker": 83,
   "webcam": 30,
   "cardo_moto": 45,
-  "kids_hp": 275,
-  "cardo_acc": 31,
+  "kids_hp": 277,
+  "cardo_acc": 32,
   "overear": 161,
   "speaker": 396,
   "tws": 277,
@@ -24,31 +24,31 @@
   "soundbar": 12,
   "(none)": 12,
   "transmitter": 18,
-  "accessory": 57,
-  "case": 75,
+  "accessory": 62,
+  "case": 80,
   "cricut_machine": 66,
   "cricut_acc": 119,
   "guitar": 19,
   "cleaner": 13,
   "camera": 15,
-  "cardo_bike": 2
+  "cardo_bike": 3
  },
  "label1": {
-  "(none)": 1133,
-  "outlet": 1085
+  "(none)": 1134,
+  "outlet": 1101
  },
  "brand": {
-  "Ohuhu": 80,
+  "Ohuhu": 83,
   "Coolpo": 9,
-  "Cardo": 96,
-  "iClever": 112,
-  "(none)": 74,
+  "Cardo": 98,
+  "iClever": 114,
+  "(none)": 76,
   "Cleer": 98,
   "Urbanista": 16,
   "Scosche": 21,
   "Marley": 39,
   "Tribit": 55,
-  "myFirst": 234,
+  "myFirst": 237,
   "Puro": 55,
   "JLab": 318,
   "Marshall": 73,
@@ -77,13 +77,13 @@
   "BUTTONS": 6,
   "DOSHISHA": 14,
   "Whoosh": 13,
-  "Tech21": 59,
+  "Tech21": 64,
   "Decoded": 24,
   "Looki": 15
  },
  "label0_source": {
-  "title": 2201,
-  "ptype": 5,
+  "title": 2216,
+  "ptype": 7,
   "(none)": 12
  },
  "unlabeled_instock": [
@@ -92,34 +92,34 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-25T01:51:42+08:00",
- "items": 2218,
+ "generated_at": "2026-12-26T01:52:45+08:00",
+ "items": 2235,
  "csv": {
-  "generated_at": "2026-12-25T01:51:42+08:00",
-  "total_items": 2218,
-  "csv_exported_items": 2144,
-  "ads_eligible_items": 851,
-  "ads_ineligible_items": 1293,
-  "excluded_items": 74,
+  "generated_at": "2026-12-26T01:52:45+08:00",
+  "total_items": 2235,
+  "csv_exported_items": 2159,
+  "ads_eligible_items": 864,
+  "ads_ineligible_items": 1295,
+  "excluded_items": 76,
   "duplicate_ids": 0,
   "missing_required_fields": {
-   "brand": 74
+   "brand": 76
   },
-  "out_of_stock_items": 447,
-  "outlet_items": 1032,
+  "out_of_stock_items": 418,
+  "outlet_items": 1046,
   "eligible_by_brand": {
-   "Cricut": 115,
+   "Cricut": 113,
    "JLab": 87,
-   "myFirst": 76,
+   "myFirst": 75,
    "Cardo": 50,
    "Tech21": 44,
+   "Ohuhu": 38,
+   "iClever": 37,
    "Marshall": 33,
-   "Ohuhu": 31,
    "EarFun": 30,
    "Audio-Technica": 30,
    "Skross": 30,
    "Apple": 30,
-   "iClever": 28,
    "Cleer": 25,
    "JBL": 25,
    "OneOdio": 22,
@@ -151,21 +151,21 @@
   "eligible_by_category": {
    "speaker": 140,
    "tws": 81,
-   "cricut_acc": 70,
+   "kids_hp": 71,
+   "cricut_acc": 68,
    "overear": 66,
-   "kids_hp": 62,
    "case": 52,
    "cricut_machine": 45,
+   "marker": 38,
    "accessory": 36,
    "open": 35,
-   "marker": 31,
    "watchband": 30,
    "travel": 29,
    "cardo_acc": 26,
    "kids_watch": 25,
    "kids_cam": 18,
    "cardo_moto": 15,
-   "3dpen": 13,
+   "3dpen": 12,
    "webcam": 10,
    "wired": 10,
    "mic": 9,
@@ -183,13 +183,13 @@
    "cardo_bike": 1
   },
   "ineligible_reasons": {
-   "無庫存": 450,
-   "非全新品": 1018,
-   "福利品(outlet)": 1032,
-   "標題含福利品等字樣": 1027
+   "無庫存": 421,
+   "非全新品": 1032,
+   "福利品(outlet)": 1046,
+   "標題含福利品等字樣": 1041
   },
-  "with_sale_price": 1897,
-  "sale_price_cleared_out_of_window": 155,
+  "with_sale_price": 1835,
+  "sale_price_cleared_out_of_window": 232,
   "excluded": [
    {
     "item_id": "631802f00b5b7e0013274c1d:631802f055e2fe0010117588",
@@ -560,9 +560,19 @@
     "item_id": "6ad1e3a7b871074ad0a27729:6ad1e3a7366d3e000d0cea6c",
     "title": "KeySmart SmartCard Gen 3 定位防丟追蹤器",
     "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6b2c7ae59fc54189067289c8:6b2c7ae560ba8700097ca722",
+    "title": "【福利品】KeySmart SmartCard Gen 3 定位防丟追蹤器 曜石黑",
+    "reason": "缺必填或格式不符：brand"
+   },
+   {
+    "item_id": "6b2c7b0f7da8e833ddfe7fd4:6b2c7b0f450a3100096681f6",
+    "title": "【盒損品】KeySmart SmartCard Gen 3 定位防丟追蹤器 曜石黑",
+    "reason": "缺必填或格式不符：brand"
    }
   ],
-  "csv_file_size": 1862466,
+  "csv_file_size": 1873879,
   "validation_status": "ok"
  }
 }
