@@ -92,20 +92,20 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-26T01:52:45+08:00",
+ "generated_at": "2026-12-27T00:55:35+08:00",
  "items": 2235,
  "csv": {
-  "generated_at": "2026-12-26T01:52:45+08:00",
+  "generated_at": "2026-12-27T00:55:35+08:00",
   "total_items": 2235,
   "csv_exported_items": 2159,
-  "ads_eligible_items": 864,
-  "ads_ineligible_items": 1295,
+  "ads_eligible_items": 862,
+  "ads_ineligible_items": 1297,
   "excluded_items": 76,
   "duplicate_ids": 0,
   "missing_required_fields": {
    "brand": 76
   },
-  "out_of_stock_items": 418,
+  "out_of_stock_items": 421,
   "outlet_items": 1046,
   "eligible_by_brand": {
    "Cricut": 113,
@@ -117,9 +117,9 @@
    "iClever": 37,
    "Marshall": 33,
    "EarFun": 30,
-   "Audio-Technica": 30,
    "Skross": 30,
    "Apple": 30,
+   "Audio-Technica": 28,
    "Cleer": 25,
    "JBL": 25,
    "OneOdio": 22,
@@ -153,7 +153,7 @@
    "tws": 81,
    "kids_hp": 71,
    "cricut_acc": 68,
-   "overear": 66,
+   "overear": 65,
    "case": 52,
    "cricut_machine": 45,
    "marker": 38,
@@ -167,8 +167,8 @@
    "cardo_moto": 15,
    "3dpen": 12,
    "webcam": 10,
-   "wired": 10,
    "mic": 9,
+   "wired": 9,
    "cleaner": 8,
    "transmitter": 7,
    "guitar": 7,
@@ -183,13 +183,13 @@
    "cardo_bike": 1
   },
   "ineligible_reasons": {
-   "無庫存": 421,
+   "無庫存": 424,
    "非全新品": 1032,
    "福利品(outlet)": 1046,
    "標題含福利品等字樣": 1041
   },
-  "with_sale_price": 1835,
-  "sale_price_cleared_out_of_window": 232,
+  "with_sale_price": 2017,
+  "sale_price_cleared_out_of_window": 0,
   "excluded": [
    {
     "item_id": "631802f00b5b7e0013274c1d:631802f055e2fe0010117588",
@@ -572,7 +572,7 @@
     "reason": "缺必填或格式不符：brand"
    }
   ],
-  "csv_file_size": 1873879,
+  "csv_file_size": 1875345,
   "validation_status": "ok"
  }
 }
