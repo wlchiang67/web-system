@@ -92,28 +92,28 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-27T00:55:35+08:00",
+ "generated_at": "2026-12-28T01:28:00+08:00",
  "items": 2235,
  "csv": {
-  "generated_at": "2026-12-27T00:55:35+08:00",
+  "generated_at": "2026-12-28T01:28:00+08:00",
   "total_items": 2235,
   "csv_exported_items": 2159,
-  "ads_eligible_items": 862,
-  "ads_ineligible_items": 1297,
+  "ads_eligible_items": 860,
+  "ads_ineligible_items": 1299,
   "excluded_items": 76,
   "duplicate_ids": 0,
   "missing_required_fields": {
    "brand": 76
   },
-  "out_of_stock_items": 421,
+  "out_of_stock_items": 425,
   "outlet_items": 1046,
   "eligible_by_brand": {
    "Cricut": 113,
    "JLab": 87,
-   "myFirst": 75,
+   "myFirst": 74,
    "Cardo": 50,
    "Tech21": 44,
-   "Ohuhu": 38,
+   "Ohuhu": 37,
    "iClever": 37,
    "Marshall": 33,
    "EarFun": 30,
@@ -156,13 +156,13 @@
    "overear": 65,
    "case": 52,
    "cricut_machine": 45,
-   "marker": 38,
+   "marker": 37,
    "accessory": 36,
    "open": 35,
    "watchband": 30,
    "travel": 29,
    "cardo_acc": 26,
-   "kids_watch": 25,
+   "kids_watch": 24,
    "kids_cam": 18,
    "cardo_moto": 15,
    "3dpen": 12,
@@ -183,13 +183,13 @@
    "cardo_bike": 1
   },
   "ineligible_reasons": {
-   "無庫存": 424,
+   "無庫存": 428,
    "非全新品": 1032,
    "福利品(outlet)": 1046,
    "標題含福利品等字樣": 1041
   },
-  "with_sale_price": 2017,
-  "sale_price_cleared_out_of_window": 0,
+  "with_sale_price": 1912,
+  "sale_price_cleared_out_of_window": 155,
   "excluded": [
    {
     "item_id": "631802f00b5b7e0013274c1d:631802f055e2fe0010117588",
@@ -572,7 +572,7 @@
     "reason": "缺必填或格式不符：brand"
    }
   ],
-  "csv_file_size": 1875345,
+  "csv_file_size": 1874541,
   "validation_status": "ok"
  }
 }
