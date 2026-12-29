@@ -91,10 +91,10 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-29T05:37:13+08:00",
+ "generated_at": "2026-12-30T02:58:32+08:00",
  "items": 2216,
  "csv": {
-  "generated_at": "2026-12-29T05:37:13+08:00",
+  "generated_at": "2026-12-30T02:58:32+08:00",
   "total_items": 2216,
   "csv_exported_items": 2140,
   "ads_eligible_items": 842,
@@ -186,8 +186,8 @@
    "福利品(outlet)": 1041,
    "標題含福利品等字樣": 1041
   },
-  "with_sale_price": 2048,
-  "sale_price_cleared_out_of_window": 0,
+  "with_sale_price": 1907,
+  "sale_price_cleared_out_of_window": 141,
   "excluded": [
    {
     "item_id": "631802f00b5b7e0013274c1d:631802f055e2fe0010117588",
@@ -570,7 +570,7 @@
     "reason": "缺必填或格式不符：brand"
    }
   ],
-  "csv_file_size": 1856916,
+  "csv_file_size": 1855810,
   "validation_status": "ok"
  }
 }
