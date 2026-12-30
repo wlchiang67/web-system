@@ -91,25 +91,25 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-30T02:58:32+08:00",
+ "generated_at": "2026-12-31T02:36:55+08:00",
  "items": 2216,
  "csv": {
-  "generated_at": "2026-12-30T02:58:32+08:00",
+  "generated_at": "2026-12-31T02:36:55+08:00",
   "total_items": 2216,
   "csv_exported_items": 2140,
-  "ads_eligible_items": 842,
-  "ads_ineligible_items": 1298,
+  "ads_eligible_items": 841,
+  "ads_ineligible_items": 1299,
   "excluded_items": 76,
   "duplicate_ids": 0,
   "missing_required_fields": {
    "brand": 76
   },
-  "out_of_stock_items": 420,
+  "out_of_stock_items": 425,
   "outlet_items": 1041,
   "eligible_by_brand": {
    "Cricut": 112,
    "JLab": 86,
-   "myFirst": 72,
+   "myFirst": 71,
    "Cardo": 50,
    "Tech21": 44,
    "Ohuhu": 37,
@@ -159,8 +159,8 @@
    "watchband": 30,
    "travel": 29,
    "cardo_acc": 26,
-   "kids_watch": 22,
    "accessory": 22,
+   "kids_watch": 21,
    "kids_cam": 18,
    "cardo_moto": 15,
    "3dpen": 12,
@@ -181,7 +181,7 @@
    "cardo_bike": 1
   },
   "ineligible_reasons": {
-   "無庫存": 423,
+   "無庫存": 428,
    "非全新品": 1032,
    "福利品(outlet)": 1041,
    "標題含福利品等字樣": 1041
@@ -570,7 +570,7 @@
     "reason": "缺必填或格式不符：brand"
    }
   ],
-  "csv_file_size": 1855810,
+  "csv_file_size": 1855831,
   "validation_status": "ok"
  }
 }
