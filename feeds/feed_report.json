@@ -1,6 +1,6 @@
 {
  "label0": {
-  "marker": 83,
+  "marker": 84,
   "webcam": 30,
   "cardo_moto": 45,
   "kids_hp": 277,
@@ -34,11 +34,11 @@
   "cardo_bike": 3
  },
  "label1": {
-  "(none)": 1120,
+  "(none)": 1121,
   "outlet": 1096
  },
  "brand": {
-  "Ohuhu": 83,
+  "Ohuhu": 84,
   "Coolpo": 9,
   "Cardo": 98,
   "iClever": 114,
@@ -81,7 +81,7 @@
   "Looki": 15
  },
  "label0_source": {
-  "title": 2197,
+  "title": 2198,
   "ptype": 7,
   "(none)": 12
  },
@@ -91,35 +91,35 @@
   "myFirst Sketch Clear 16吋 透明繪圖板",
   "myFirst Sketch Clear 16吋 透明繪圖板"
  ],
- "generated_at": "2026-12-31T02:36:55+08:00",
- "items": 2216,
+ "generated_at": "2027-01-01T02:54:50+08:00",
+ "items": 2217,
  "csv": {
-  "generated_at": "2026-12-31T02:36:55+08:00",
-  "total_items": 2216,
-  "csv_exported_items": 2140,
-  "ads_eligible_items": 841,
-  "ads_ineligible_items": 1299,
+  "generated_at": "2027-01-01T02:54:50+08:00",
+  "total_items": 2217,
+  "csv_exported_items": 2141,
+  "ads_eligible_items": 847,
+  "ads_ineligible_items": 1294,
   "excluded_items": 76,
   "duplicate_ids": 0,
   "missing_required_fields": {
    "brand": 76
   },
-  "out_of_stock_items": 425,
+  "out_of_stock_items": 412,
   "outlet_items": 1041,
   "eligible_by_brand": {
    "Cricut": 112,
    "JLab": 86,
-   "myFirst": 71,
-   "Cardo": 50,
+   "myFirst": 73,
+   "Cardo": 49,
    "Tech21": 44,
    "Ohuhu": 37,
    "iClever": 36,
-   "Marshall": 33,
+   "Marshall": 34,
    "Audio-Technica": 30,
    "Skross": 30,
    "Apple": 30,
+   "Cleer": 29,
    "EarFun": 29,
-   "Cleer": 25,
    "JBL": 25,
    "OneOdio": 22,
    "Audio Pro": 18,
@@ -147,20 +147,20 @@
    "Ampere": 1
   },
   "eligible_by_category": {
-   "speaker": 140,
+   "speaker": 141,
    "tws": 79,
    "kids_hp": 70,
    "cricut_acc": 67,
    "overear": 66,
    "case": 52,
    "cricut_machine": 45,
+   "open": 40,
    "marker": 37,
-   "open": 35,
    "watchband": 30,
    "travel": 29,
-   "cardo_acc": 26,
+   "cardo_acc": 25,
+   "kids_watch": 23,
    "accessory": 22,
-   "kids_watch": 21,
    "kids_cam": 18,
    "cardo_moto": 15,
    "3dpen": 12,
@@ -168,8 +168,8 @@
    "wired": 10,
    "mic": 9,
    "cleaner": 8,
-   "transmitter": 7,
    "guitar": 7,
+   "transmitter": 6,
    "camera": 6,
    "cardo_outdoor": 5,
    "hrm": 4,
@@ -181,13 +181,13 @@
    "cardo_bike": 1
   },
   "ineligible_reasons": {
-   "無庫存": 428,
+   "無庫存": 415,
    "非全新品": 1032,
    "福利品(outlet)": 1041,
    "標題含福利品等字樣": 1041
   },
-  "with_sale_price": 1907,
-  "sale_price_cleared_out_of_window": 141,
+  "with_sale_price": 1830,
+  "sale_price_cleared_out_of_window": 219,
   "excluded": [
    {
     "item_id": "631802f00b5b7e0013274c1d:631802f055e2fe0010117588",
@@ -570,7 +570,7 @@
     "reason": "缺必填或格式不符：brand"
    }
   ],
-  "csv_file_size": 1855831,
+  "csv_file_size": 1855969,
   "validation_status": "ok"
  }
 }
